@@ -1,0 +1,676 @@
+{
+ "G1": {
+  "claims": 122,
+  "established": 122,
+  "refuted": 0,
+  "fields": 40,
+  "files": [
+   {
+    "file": "G1.jsonl",
+    "claims": 122,
+    "approx_tokens": 22655,
+    "first_id": "A01.01-K02",
+    "last_id": "E18.06-K16"
+   }
+  ]
+ },
+ "G2": {
+  "claims": 148,
+  "established": 148,
+  "refuted": 0,
+  "fields": 41,
+  "files": [
+   {
+    "file": "G2.jsonl",
+    "claims": 148,
+    "approx_tokens": 26661,
+    "first_id": "A01.07-K12",
+    "last_id": "F03.01-K10"
+   }
+  ]
+ },
+ "G3": {
+  "claims": 150,
+  "established": 150,
+  "refuted": 0,
+  "fields": 38,
+  "files": [
+   {
+    "file": "G3.jsonl",
+    "claims": 150,
+    "approx_tokens": 27438,
+    "first_id": "A01.01-K14",
+    "last_id": "F03.09-K18"
+   }
+  ]
+ },
+ "G4": {
+  "claims": 151,
+  "established": 151,
+  "refuted": 0,
+  "fields": 34,
+  "files": [
+   {
+    "file": "G4_01.jsonl",
+    "claims": 76,
+    "approx_tokens": 14398,
+    "first_id": "A01.01-K07",
+    "last_id": "D02.09-K03"
+   },
+   {
+    "file": "G4_02.jsonl",
+    "claims": 75,
+    "approx_tokens": 12815,
+    "first_id": "D02.09-K05",
+    "last_id": "F03.11-K20"
+   }
+  ]
+ },
+ "G5": {
+  "claims": 133,
+  "established": 133,
+  "refuted": 0,
+  "fields": 41,
+  "files": [
+   {
+    "file": "G5.jsonl",
+    "claims": 133,
+    "approx_tokens": 23263,
+    "first_id": "A01.07-K09",
+    "last_id": "F03.11-K14"
+   }
+  ]
+ },
+ "G6": {
+  "claims": 27,
+  "established": 27,
+  "refuted": 0,
+  "fields": 14,
+  "files": [
+   {
+    "file": "G6.jsonl",
+    "claims": 27,
+    "approx_tokens": 4727,
+    "first_id": "A04.09-K15",
+    "last_id": "F03.06-K17"
+   }
+  ]
+ },
+ "G7": {
+  "claims": 53,
+  "established": 52,
+  "refuted": 1,
+  "fields": 30,
+  "files": [
+   {
+    "file": "G7.jsonl",
+    "claims": 53,
+    "approx_tokens": 9322,
+    "first_id": "A01.05-K06",
+    "last_id": "E18.06-K19"
+   }
+  ]
+ },
+ "G8": {
+  "claims": 21,
+  "established": 21,
+  "refuted": 0,
+  "fields": 11,
+  "files": [
+   {
+    "file": "G8.jsonl",
+    "claims": 21,
+    "approx_tokens": 3847,
+    "first_id": "A09.01-K20",
+    "last_id": "E14.04-K07"
+   }
+  ]
+ },
+ "G9": {
+  "claims": 25,
+  "established": 25,
+  "refuted": 0,
+  "fields": 11,
+  "files": [
+   {
+    "file": "G9.jsonl",
+    "claims": 25,
+    "approx_tokens": 4513,
+    "first_id": "A03.04-K15",
+    "last_id": "F03.11-K05"
+   }
+  ]
+ },
+ "G10": {
+  "claims": 37,
+  "established": 36,
+  "refuted": 1,
+  "fields": 22,
+  "files": [
+   {
+    "file": "G10.jsonl",
+    "claims": 37,
+    "approx_tokens": 6491,
+    "first_id": "A01.01-K01",
+    "last_id": "E15.10-K11"
+   }
+  ]
+ },
+ "G11": {
+  "claims": 62,
+  "established": 62,
+  "refuted": 0,
+  "fields": 22,
+  "files": [
+   {
+    "file": "G11.jsonl",
+    "claims": 62,
+    "approx_tokens": 11383,
+    "first_id": "A01.02-K10",
+    "last_id": "E18.01-K28"
+   }
+  ]
+ },
+ "G12": {
+  "claims": 64,
+  "established": 64,
+  "refuted": 0,
+  "fields": 24,
+  "files": [
+   {
+    "file": "G12.jsonl",
+    "claims": 64,
+    "approx_tokens": 11064,
+    "first_id": "A01.05-K09",
+    "last_id": "E15.10-K09"
+   }
+  ]
+ },
+ "S0": {
+  "claims": 215,
+  "established": 215,
+  "refuted": 0,
+  "fields": 40,
+  "files": [
+   {
+    "file": "S0_01.jsonl",
+    "claims": 108,
+    "approx_tokens": 20211,
+    "first_id": "A01.05-K07",
+    "last_id": "C09.07-K01"
+   },
+   {
+    "file": "S0_02.jsonl",
+    "claims": 107,
+    "approx_tokens": 19019,
+    "first_id": "C12.01-K17",
+    "last_id": "F03.09-K14"
+   }
+  ]
+ },
+ "S1": {
+  "claims": 144,
+  "established": 144,
+  "refuted": 0,
+  "fields": 22,
+  "files": [
+   {
+    "file": "S1.jsonl",
+    "claims": 144,
+    "approx_tokens": 26017,
+    "first_id": "A01.03-K02",
+    "last_id": "F01.06-K07"
+   }
+  ]
+ },
+ "S2": {
+  "claims": 134,
+  "established": 134,
+  "refuted": 0,
+  "fields": 34,
+  "files": [
+   {
+    "file": "S2.jsonl",
+    "claims": 134,
+    "approx_tokens": 24533,
+    "first_id": "A01.02-K13",
+    "last_id": "F02.10-K09"
+   }
+  ]
+ },
+ "S3": {
+  "claims": 142,
+  "established": 142,
+  "refuted": 0,
+  "fields": 34,
+  "files": [
+   {
+    "file": "S3.jsonl",
+    "claims": 142,
+    "approx_tokens": 25950,
+    "first_id": "A01.03-K30",
+    "last_id": "F03.11-K10"
+   }
+  ]
+ },
+ "S4": {
+  "claims": 107,
+  "established": 107,
+  "refuted": 0,
+  "fields": 28,
+  "files": [
+   {
+    "file": "S4.jsonl",
+    "claims": 107,
+    "approx_tokens": 19675,
+    "first_id": "A01.01-K06",
+    "last_id": "F02.07-K29"
+   }
+  ]
+ },
+ "S5": {
+  "claims": 92,
+  "established": 92,
+  "refuted": 0,
+  "fields": 23,
+  "files": [
+   {
+    "file": "S5.jsonl",
+    "claims": 92,
+    "approx_tokens": 15795,
+    "first_id": "A04.06-K06",
+    "last_id": "E13.07-K26"
+   }
+  ]
+ },
+ "S6": {
+  "claims": 156,
+  "established": 156,
+  "refuted": 0,
+  "fields": 25,
+  "files": [
+   {
+    "file": "S6_01.jsonl",
+    "claims": 78,
+    "approx_tokens": 13736,
+    "first_id": "A02.03-K01",
+    "last_id": "C05.01-K08"
+   },
+   {
+    "file": "S6_02.jsonl",
+    "claims": 78,
+    "approx_tokens": 13037,
+    "first_id": "C05.01-K12",
+    "last_id": "F03.13-K23"
+   }
+  ]
+ },
+ "S7": {
+  "claims": 106,
+  "established": 106,
+  "refuted": 0,
+  "fields": 23,
+  "files": [
+   {
+    "file": "S7.jsonl",
+    "claims": 106,
+    "approx_tokens": 19047,
+    "first_id": "A03.06-K20",
+    "last_id": "F03.07-K33"
+   }
+  ]
+ },
+ "S8": {
+  "claims": 33,
+  "established": 33,
+  "refuted": 0,
+  "fields": 8,
+  "files": [
+   {
+    "file": "S8.jsonl",
+    "claims": 33,
+    "approx_tokens": 5949,
+    "first_id": "A06.04-K11",
+    "last_id": "E01.07-K24"
+   }
+  ]
+ },
+ "S9": {
+  "claims": 45,
+  "established": 45,
+  "refuted": 0,
+  "fields": 15,
+  "files": [
+   {
+    "file": "S9.jsonl",
+    "claims": 45,
+    "approx_tokens": 7777,
+    "first_id": "A03.08-K40",
+    "last_id": "E18.09-K10"
+   }
+  ]
+ },
+ "O1": {
+  "claims": 55,
+  "established": 55,
+  "refuted": 0,
+  "fields": 25,
+  "files": [
+   {
+    "file": "O1.jsonl",
+    "claims": 55,
+    "approx_tokens": 9203,
+    "first_id": "A02.04-K01",
+    "last_id": "E18.09-K11"
+   }
+  ]
+ },
+ "O2": {
+  "claims": 15,
+  "established": 15,
+  "refuted": 0,
+  "fields": 10,
+  "files": [
+   {
+    "file": "O2.jsonl",
+    "claims": 15,
+    "approx_tokens": 2683,
+    "first_id": "A01.06-K17",
+    "last_id": "E11.09-K17"
+   }
+  ]
+ },
+ "O3": {
+  "claims": 52,
+  "established": 52,
+  "refuted": 0,
+  "fields": 19,
+  "files": [
+   {
+    "file": "O3.jsonl",
+    "claims": 52,
+    "approx_tokens": 9869,
+    "first_id": "A01.01-K22",
+    "last_id": "F03.06-K12"
+   }
+  ]
+ },
+ "O4": {
+  "claims": 21,
+  "established": 21,
+  "refuted": 0,
+  "fields": 10,
+  "files": [
+   {
+    "file": "O4.jsonl",
+    "claims": 21,
+    "approx_tokens": 3950,
+    "first_id": "A02.05-K01",
+    "last_id": "F01.11-K22"
+   }
+  ]
+ },
+ "O5": {
+  "claims": 18,
+  "established": 18,
+  "refuted": 0,
+  "fields": 7,
+  "files": [
+   {
+    "file": "O5.jsonl",
+    "claims": 18,
+    "approx_tokens": 3181,
+    "first_id": "A01.01-K30",
+    "last_id": "E09.06-K08"
+   }
+  ]
+ },
+ "O6": {
+  "claims": 25,
+  "established": 24,
+  "refuted": 1,
+  "fields": 12,
+  "files": [
+   {
+    "file": "O6.jsonl",
+    "claims": 25,
+    "approx_tokens": 4349,
+    "first_id": "A12.01-K02",
+    "last_id": "F02.06-K09"
+   }
+  ]
+ },
+ "O7": {
+  "claims": 104,
+  "established": 104,
+  "refuted": 0,
+  "fields": 21,
+  "files": [
+   {
+    "file": "O7.jsonl",
+    "claims": 104,
+    "approx_tokens": 18514,
+    "first_id": "A02.08-K01",
+    "last_id": "F01.02-K10"
+   }
+  ]
+ },
+ "O8": {
+  "claims": 8,
+  "established": 8,
+  "refuted": 0,
+  "fields": 6,
+  "files": [
+   {
+    "file": "O8.jsonl",
+    "claims": 8,
+    "approx_tokens": 1410,
+    "first_id": "C09.02-K01",
+    "last_id": "E12.08-K17"
+   }
+  ]
+ },
+ "memory": {
+  "claims": 476,
+  "established": 476,
+  "refuted": 0,
+  "fields": 61,
+  "files": [
+   {
+    "file": "memory_01.jsonl",
+    "claims": 119,
+    "approx_tokens": 20688,
+    "first_id": "A01.04-K11",
+    "last_id": "A10.06-K06"
+   },
+   {
+    "file": "memory_02.jsonl",
+    "claims": 119,
+    "approx_tokens": 22796,
+    "first_id": "A10.06-K15",
+    "last_id": "C02.04-K02"
+   },
+   {
+    "file": "memory_03.jsonl",
+    "claims": 119,
+    "approx_tokens": 20987,
+    "first_id": "C02.04-K07",
+    "last_id": "C10.05-K30"
+   },
+   {
+    "file": "memory_04.jsonl",
+    "claims": 119,
+    "approx_tokens": 21055,
+    "first_id": "C11.07-K08",
+    "last_id": "F03.10-K13"
+   }
+  ]
+ },
+ "logging": {
+  "claims": 17,
+  "established": 17,
+  "refuted": 0,
+  "fields": 10,
+  "files": [
+   {
+    "file": "logging.jsonl",
+    "claims": 17,
+    "approx_tokens": 3033,
+    "first_id": "E09.09-K18",
+    "last_id": "E18.08-K31"
+   }
+  ]
+ },
+ "general_G": {
+  "claims": 789,
+  "established": 789,
+  "refuted": 0,
+  "fields": 65,
+  "files": [
+   {
+    "file": "general_G_01.jsonl",
+    "claims": 132,
+    "approx_tokens": 23623,
+    "first_id": "A01.08-K12",
+    "last_id": "F03.12-K16"
+   },
+   {
+    "file": "general_G_02.jsonl",
+    "claims": 132,
+    "approx_tokens": 24598,
+    "first_id": "F03.12-K22",
+    "last_id": "E02.01-K17"
+   },
+   {
+    "file": "general_G_03.jsonl",
+    "claims": 132,
+    "approx_tokens": 24505,
+    "first_id": "E04.09-K19",
+    "last_id": "D05.09-K09"
+   },
+   {
+    "file": "general_G_04.jsonl",
+    "claims": 132,
+    "approx_tokens": 24343,
+    "first_id": "D05.09-K11",
+    "last_id": "A10.10-K21"
+   },
+   {
+    "file": "general_G_05.jsonl",
+    "claims": 132,
+    "approx_tokens": 22638,
+    "first_id": "A10.10-K22",
+    "last_id": "D03.09-K04"
+   },
+   {
+    "file": "general_G_06.jsonl",
+    "claims": 129,
+    "approx_tokens": 23056,
+    "first_id": "D03.09-K10",
+    "last_id": "F03.12-K17"
+   }
+  ]
+ },
+ "general_O": {
+  "claims": 377,
+  "established": 377,
+  "refuted": 0,
+  "fields": 65,
+  "files": [
+   {
+    "file": "general_O_01.jsonl",
+    "claims": 126,
+    "approx_tokens": 22959,
+    "first_id": "A04.03-K15",
+    "last_id": "A17.03-K16"
+   },
+   {
+    "file": "general_O_02.jsonl",
+    "claims": 126,
+    "approx_tokens": 22861,
+    "first_id": "A17.04-K18",
+    "last_id": "A09.09-K10"
+   },
+   {
+    "file": "general_O_03.jsonl",
+    "claims": 125,
+    "approx_tokens": 22264,
+    "first_id": "A09.09-K11",
+    "last_id": "F03.03-K18"
+   }
+  ]
+ },
+ "general_S": {
+  "claims": 120,
+  "established": 120,
+  "refuted": 0,
+  "fields": 42,
+  "files": [
+   {
+    "file": "general_S.jsonl",
+    "claims": 120,
+    "approx_tokens": 21581,
+    "first_id": "A04.04-K17",
+    "last_id": "F02.11-K11"
+   }
+  ]
+ },
+ "general_other": {
+  "claims": 76,
+  "established": 76,
+  "refuted": 0,
+  "fields": 38,
+  "files": [
+   {
+    "file": "general_other.jsonl",
+    "claims": 76,
+    "approx_tokens": 13068,
+    "first_id": "A02.04-K30",
+    "last_id": "F03.09-K15"
+   }
+  ]
+ },
+ "none": {
+  "claims": 734,
+  "established": 723,
+  "refuted": 11,
+  "fields": 65,
+  "files": [
+   {
+    "file": "none_01.jsonl",
+    "claims": 147,
+    "approx_tokens": 24447,
+    "first_id": "A01.02-K01",
+    "last_id": "A13.01-K01"
+   },
+   {
+    "file": "none_02.jsonl",
+    "claims": 147,
+    "approx_tokens": 23602,
+    "first_id": "A13.01-K02",
+    "last_id": "B02.01-K03"
+   },
+   {
+    "file": "none_03.jsonl",
+    "claims": 147,
+    "approx_tokens": 24345,
+    "first_id": "B02.01-K04",
+    "last_id": "C11.04-K06"
+   },
+   {
+    "file": "none_04.jsonl",
+    "claims": 147,
+    "approx_tokens": 23410,
+    "first_id": "C11.04-K08",
+    "last_id": "E06.05-K25"
+   },
+   {
+    "file": "none_05.jsonl",
+    "claims": 146,
+    "approx_tokens": 23563,
+    "first_id": "E06.09-K03",
+    "last_id": "F03.13-K08"
+   }
+  ]
+ }
+}
