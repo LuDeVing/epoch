@@ -130,3 +130,5 @@ Order to run: T0, then T1 and T2 (cheapest, decide if any learner is worth build
 **Audit (code check, 2026-11-03):** C07.07-K06, C07.07-K18 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.
 
 **Audit (code check, 2026-11-20):** C07.04-K09 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.
+
+**Audit (code check, 2026-12-07):** C07.06-K03 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.

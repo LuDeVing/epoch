@@ -28,7 +28,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Pragma-dialectics | [`subfields/04_pragma_dialectics/DEEP.md`](subfields/04_pragma_dialectics/DEEP.md) | done, batch 10 (2026-11-17) |
 | Argument evaluation criteria | [`subfields/05_argument_evaluation_criteria/DEEP.md`](subfields/05_argument_evaluation_criteria/DEEP.md) | done, batch 9 (2026-11-09) |
 | Formal argumentation frameworks (AI) | [`subfields/06_formal_argumentation_frameworks/DEEP.md`](subfields/06_formal_argumentation_frameworks/DEEP.md) | done, batch 9 (2026-11-09) |
-| Informal logic of natural-language deduction | | not started |
+| Informal logic of natural-language deduction | [`subfields/07_informal_logic_of_natural_language_deduction/DEEP.md`](subfields/07_informal_logic_of_natural_language_deduction/DEEP.md) | done, batch 11a (2026-11-25) |
 | Rhetoric and multimodal argument | | not started |
 | Dialogue types | | not started |
 

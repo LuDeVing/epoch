@@ -33,8 +33,8 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Matrix tests and task analysis | [`subfields/06_matrix_tests_and_task_analysis/DEEP.md`](subfields/06_matrix_tests_and_task_analysis/DEEP.md) | done, batch 9 (2026-11-09) |
 | Item difficulty modelling | [`subfields/07_item_difficulty_modelling/DEEP.md`](subfields/07_item_difficulty_modelling/DEEP.md) | done, batch 5 (2026-10-27) |
 | Strategy on matrices | [`subfields/08_strategy_on_matrices/DEEP.md`](subfields/08_strategy_on_matrices/DEEP.md) | done, batch 9 (2026-11-09) |
-| Motivation and test performance | | not started |
-| Processing speed, executive function, prediction, genetics | | not started |
+| Motivation and test performance | [`subfields/09_motivation_and_test_performance/DEEP.md`](subfields/09_motivation_and_test_performance/DEEP.md) | done, batch 11a (2026-11-25) |
+| Processing speed, executive function, prediction, genetics | [`subfields/10_processing_speed_executive_function_predictio/DEEP.md`](subfields/10_processing_speed_executive_function_predictio/DEEP.md) | done, batch 11a (2026-11-25) |
 
 ## Dig into next
 

@@ -34,7 +34,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Simulation vs theory accounts | [`subfields/05_simulation_vs_theory_accounts/DEEP.md`](subfields/05_simulation_vs_theory_accounts/DEEP.md) | done, batch 10 (2026-11-17) |
 | Piagetian and neo-Piagetian stages | [`subfields/06_piagetian_and_neo_piagetian_stages/DEEP.md`](subfields/06_piagetian_and_neo_piagetian_stages/DEEP.md) | done, batch 10 (2026-11-17) |
 | Vygotsky: scaffolding | [`subfields/07_vygotsky_scaffolding/DEEP.md`](subfields/07_vygotsky_scaffolding/DEEP.md) | done, batch 8 (2026-11-01) |
-| Core knowledge | | not started |
+| Core knowledge | [`subfields/08_core_knowledge/DEEP.md`](subfields/08_core_knowledge/DEEP.md) | done, batch 11a (2026-11-25) |
 | Scientific reasoning skills | [`subfields/09_scientific_reasoning_skills/DEEP.md`](subfields/09_scientific_reasoning_skills/DEEP.md) | done, batch 7 (2026-11-01) |
 | Executive function, exploration vs exploitation | [`subfields/10_executive_function_exploration_vs_exploitatio/DEEP.md`](subfields/10_executive_function_exploration_vs_exploitatio/DEEP.md) | done, batch 8 (2026-11-01) |
 

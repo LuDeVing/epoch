@@ -28,7 +28,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Statistical MDL | [`subfields/03_statistical_mdl/DEEP.md`](subfields/03_statistical_mdl/DEEP.md) | done, batch 6 (2026-10-31) |
 | Minimum message length | [`subfields/04_minimum_message_length/DEEP.md`](subfields/04_minimum_message_length/DEEP.md) | done, batch 10 (2026-11-17) |
 | MDL and Bayes | [`subfields/05_mdl_and_bayes/DEEP.md`](subfields/05_mdl_and_bayes/DEEP.md) | done, batch 9 (2026-11-09) |
-| Model selection links | | not started |
+| Model selection links | [`subfields/06_model_selection_links/DEEP.md`](subfields/06_model_selection_links/DEEP.md) | done, batch 11a (2026-11-25) |
 | Algorithmic MDL | [`subfields/07_algorithmic_mdl/DEEP.md`](subfields/07_algorithmic_mdl/DEEP.md) | done, batch 7 (2026-11-01) |
 | MDL program synthesis on ARC | [`subfields/08_mdl_program_synthesis_on_arc/DEEP.md`](subfields/08_mdl_program_synthesis_on_arc/DEEP.md) | done, batch 5 (2026-10-27) |
 | Compression at inference time | [`subfields/09_compression_at_inference_time/DEEP.md`](subfields/09_compression_at_inference_time/DEEP.md) | done, batch 9 (2026-11-09) |

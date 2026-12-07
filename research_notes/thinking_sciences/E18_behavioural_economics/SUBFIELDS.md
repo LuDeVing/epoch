@@ -29,7 +29,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Prospect theory | [`subfields/04_prospect_theory/DEEP.md`](subfields/04_prospect_theory/DEEP.md) | done, batch 10 (2026-11-17) |
 | Choice architecture and nudging | [`subfields/05_choice_architecture_and_nudging/DEEP.md`](subfields/05_choice_architecture_and_nudging/DEEP.md) | done, batch 9 (2026-11-09) |
 | Nudge evidence | [`subfields/06_nudge_evidence/DEEP.md`](subfields/06_nudge_evidence/DEEP.md) | done, batch 9 (2026-11-09) |
-| Behavioural finance and game theory | | not started |
+| Behavioural finance and game theory | [`subfields/07_behavioural_finance_and_game_theory/DEEP.md`](subfields/07_behavioural_finance_and_game_theory/DEEP.md) | done, batch 11a (2026-11-25) |
 | Debiasing | [`subfields/08_debiasing/DEEP.md`](subfields/08_debiasing/DEEP.md) | done, batch 10 (2026-11-17) |
 | Resource-rational analysis | [`subfields/09_resource_rational_analysis/DEEP.md`](subfields/09_resource_rational_analysis/DEEP.md) | done, batch 7 (2026-11-01) |
 | Noise and judgement | [`subfields/10_noise_and_judgement/DEEP.md`](subfields/10_noise_and_judgement/DEEP.md) | done, batch 7 (2026-11-01) |

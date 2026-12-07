@@ -29,7 +29,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Non-monotonic and default logic | [`subfields/04_non_monotonic_and_default_logic/DEEP.md`](subfields/04_non_monotonic_and_default_logic/DEEP.md) | done, batch 5 (2026-10-27) |
 | Modal and epistemic logic | [`subfields/05_modal_and_epistemic_logic/DEEP.md`](subfields/05_modal_and_epistemic_logic/DEEP.md) | done, batch 10 (2026-11-17) |
 | Paraconsistent logic | [`subfields/06_paraconsistent_logic/DEEP.md`](subfields/06_paraconsistent_logic/DEEP.md) | done, batch 8 (2026-11-01) |
-| Intuitionistic and constructive logic | | not started |
+| Intuitionistic and constructive logic | [`subfields/07_intuitionistic_and_constructive_logic/DEEP.md`](subfields/07_intuitionistic_and_constructive_logic/DEEP.md) | done, batch 11a (2026-11-25) |
 | Logic programming and knowledge representation | [`subfields/08_logic_programming_and_knowledge_representatio/DEEP.md`](subfields/08_logic_programming_and_knowledge_representatio/DEEP.md) | done, batch 9 (2026-11-09) |
 | Inductive logic and ILP | [`subfields/09_inductive_logic_and_ilp/DEEP.md`](subfields/09_inductive_logic_and_ilp/DEEP.md) | done, batch 9 (2026-11-09) |
 | Computability and complexity | | not started |

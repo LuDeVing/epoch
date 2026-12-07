@@ -1,0 +1,31 @@
+# Cross-language domains: what we don't know and should test
+*Candidates for the schema that are not established. Nothing here goes into SCHEMA.md until its test passes. Source: DEEP.md, claims.jsonl, critique.md in this folder.*
+
+## Test before adding
+| ID | What we don't know | If it works, we add | Schema part | Evidence so far | Test (arms at equal tokens; items; metric) | Add if | Priority |
+|---|---|---|---|---|---|---|---|
+| A15.07-U1 | Does forced step-by-step verbalisation lower our agent's accuracy on perceptual or pattern-learning items? | Guardrail: no forced explanation on pattern or perceptual steps; answer directly, then check | G | K17, d15, d06; single-source, older models only, human analogue contested | A: direct answer. B: forced explanation. 60 artificial-grammar items, 40 rule-induction items, 40 logic items as control; same token cap; accuracy | B below A by at least 5 points (paired CI excludes 0) on pattern items AND no loss for A on logic items | High |
+| A15.07-U2 | Does prompt language change accuracy on reversed or paraphrased reasoning chains at our model size? | Rule: run small-model steps in the stronger language; otherwise nothing | S0 | K13, a32, b19, b20, d04; single-source, small models; gap closes at 14B+ | A: English prompt. B: second-language prompt (translated). 200 BICAUSE-style reversed chains plus 200 MMLU-ProX items; same tokens; accuracy gap | Gap of at least 5 points on our model with CI excluding 0. If under 2 points, close the question | Med |
+| A15.07-U3 | Does stating the spatial frame in text help a text-only LLM on ambiguous left/right/front/back items? | S0 step: state the frame before solving | S0 / O6 | K15, d01, d02, c09; VLM only, single-source; negative in COMFORT (-1.9 to -5.7 points) | A: plain. B: "use the object's frame". 100 ambiguous spatial items across 3 frames; accuracy per frame | B beats A by at least 5 points on non-egocentric items. Otherwise drop | Med |
+| A15.07-U4 | Does converting spatial relations to (relation, relatum, frame, origin) tuples in code beat model mental rotation? | O6 representation for spatial items; code-side transform | O6 / G5 | c09, c11, d01; models fail egocentric transformation (SpatialText), single-source | A: model alone. B: code transform with model parsing only. Same 100 items; accuracy | B beats A by at least 10 points and the parsing cost stays under the token budget | Med |
+| A15.07-U5 | Does generating a category label help only near a category boundary? | O6 variant: label first near thresholds, skip far from them | O6 | K03, d06, a05; human-only, small N (21 per group), contested | A: label then judge. B: judge directly. 100 graded items, half near boundary; accuracy split near/far | Label gain of at least 5 points near, under 2 far | Low |
+| A15.07-U6 | Does input uncertainty pull answers toward category prototypes? | Check in G3: probe uncertain inputs with a mutation test for prototype answers | G3 | b01, b04; human model, single-source | A: clean input. B: noisy input (same items). Share of answers equal to the prototype; accuracy | Share rises by at least 10 points with noise AND accuracy falls; then add a prototype-pull check | Low |
+| A15.07-U7 | Do future-oriented framing words shift our agent's choices in intertemporal tasks? | Warning: neutralise framing words in tasks with time trade-offs | S0 | K16, K22, c18, d14; single-source, contested in humans, old models | A: neutral wording. B: future-oriented wording. 60 intertemporal choice items; share of larger-later | Shift of at least 10 points between A and B; then add a framing-neutralisation step | Low |
+| A15.07-U8 | Does gender or number inflection bias our agent's judgements of role or adjective choice? | Lemmatise before bias checks | G | K09, a26, a27, c04; embeddings and 7B models, established for embeddings | A: original text. B: lemmatised text. 100 inflected-noun items in 3 languages; stereotype rate | Rate drops by at least 10 points under B | Low |
+| A15.07-U9 | Does chain of thought change patience in intertemporal choices (GPT-4 16% to 34.5% larger-later)? | Note in G11: reasoning mode shifts value judgements, so fix the mode for value questions | G11 | d14; single-source, older model | A: direct. B: short CoT. 60 intertemporal items; share larger-later | Shift of at least 10 points on our model | Low |
+| A15.07-U10 | Do feature-sharing circuits predict cross-language accuracy gaps? | Nothing now; would justify a pivot-language route | S0 | K14, K18, c17, d03; no link measured | Needs model internals; run only if we hold an open-weight model. Correlate per-language feature overlap with accuracy gap on MMLU-ProX | Correlation r above 0.5 over at least 15 languages | Low |
+
+## Open questions we cannot test on our bench yet
+- Piraha-style approximate number and numeral-classifier effects in LLMs: no study and no benchmark found (K19). Would need a new item set in a classifier language and a way to score count accuracy beyond the verbal range.
+- Russian blues with preregistered N above 100: a human study; we cannot run it. Would need a lab partner (K20).
+- Original sample sizes and effect sizes for Berlin-Kay 1969, WCS, Samuel 2019 counts, Hendricks and Boroditsky 2017. Needs full texts.
+- Frontier-model reversed-chain accuracy by prompt language: no published test at 14B+ beyond Babel's Qwen family; we would need to run it (U2).
+- Space-time metaphor effects on LLM reasoning: no study (K19).
+- Verbal overshadowing in current reasoning models: Liu et al. used older models; needs a rerun.
+- SpatialText per-model numbers: not extracted; needs the full paper tables.
+- Whether LLM colour boundaries shift with prompt language across several VLMs (a31 is one VLM).
+
+## Order to run
+1. U1 (verbalisation on pattern items): cheapest, strongest LLM evidence (GPT-4o 87.5 to 64.4), and a yes would add a real guardrail.
+2. U3/U4 together (explicit frame vs code frame conversion): same item set, and the negative COMFORT result makes the code-side alternative the likely win.
+3. U2 (prompt language at our model size): one translated item set; only changes anything if we run small models, so it can also close the question quickly.

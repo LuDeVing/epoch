@@ -148,3 +148,5 @@ All 36 unknown ids are covered. Cross-cutting: every test above also needs the S
 **Audit (code check, 2026-11-03):** E10.07-K22, E10.07-K27 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.
 
 **Audit (code check, 2026-11-10):** E10.08-K03, E10.08-K10, E10.08-K16 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.
+
+**Audit (code check, 2026-12-07):** E10.05-K03 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.

@@ -30,7 +30,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Resource-rational analysis | covered in [`subfields/06_resource_rational_strategy_selection/DEEP.md`](subfields/06_resource_rational_strategy_selection/DEEP.md) | done, batch 4 (2026-10-26) |
 | Rational strategy selection | [`subfields/06_resource_rational_strategy_selection/DEEP.md`](subfields/06_resource_rational_strategy_selection/DEEP.md) | done, batch 4 (2026-10-26) |
 | Probabilistic programming | [`subfields/07_probabilistic_programming/DEEP.md`](subfields/07_probabilistic_programming/DEEP.md) | done, batch 10 (2026-11-17) |
-| Intuitive theories and simulation | | not started |
+| Intuitive theories and simulation | [`subfields/08_intuitive_theories_and_simulation/DEEP.md`](subfields/08_intuitive_theories_and_simulation/DEEP.md) | done, batch 11a (2026-11-25) |
 | Metacognition models | [`subfields/09_metacognition_models/DEEP.md`](subfields/09_metacognition_models/DEEP.md) | done, batch 8 (2026-11-01) |
 | LLMs as cognitive subjects | | not started |
 

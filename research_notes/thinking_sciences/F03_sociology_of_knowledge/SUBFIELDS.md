@@ -28,7 +28,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 |---|---|---|
 | Sociology of science and Merton's norms | [`subfields/01_sociology_of_science_and_merton_s_norms/DEEP.md`](subfields/01_sociology_of_science_and_merton_s_norms/DEEP.md) | done, batch 8 (2026-11-01) |
 | Strong Programme and SSK | [`subfields/02_strong_programme_and_ssk/DEEP.md`](subfields/02_strong_programme_and_ssk/DEEP.md) | done, batch 10 (2026-11-17) |
-| Laboratory studies and ANT | | not started |
+| Laboratory studies and ANT | [`subfields/03_laboratory_studies_and_ant/DEEP.md`](subfields/03_laboratory_studies_and_ant/DEEP.md) | done, batch 11a (2026-11-25) |
 | Network epistemology | [`subfields/04_network_epistemology/DEEP.md`](subfields/04_network_epistemology/DEEP.md) | done, batch 7 (2026-11-01) |
 | Division of cognitive labour | [`subfields/05_division_of_cognitive_labour/DEEP.md`](subfields/05_division_of_cognitive_labour/DEEP.md) | done, batch 7 (2026-11-01) |
 | Epistemic diversity | [`subfields/06_epistemic_diversity/DEEP.md`](subfields/06_epistemic_diversity/DEEP.md) | done, batch 9 (2026-11-09) |

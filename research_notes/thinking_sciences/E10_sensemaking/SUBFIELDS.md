@@ -25,7 +25,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Frame activities (elaborate, question, compare, preserve, reframe, seek) | covered in [`subfields/01_data_frame_theory_and_frame_activities/DEEP.md`](subfields/01_data_frame_theory_and_frame_activities/DEEP.md) | done, batch 3 (2026-10-26) |
 | Anomaly handling and fixation | [`subfields/03_anomaly_handling_and_fixation/DEEP.md`](subfields/03_anomaly_handling_and_fixation/DEEP.md) | done, batch 3 (2026-10-26) |
 | Weick's organisational sensemaking | [`subfields/04_weick_s_organisational_sensemaking/DEEP.md`](subfields/04_weick_s_organisational_sensemaking/DEEP.md) | done, batch 10 (2026-11-17) |
-| Reviews that map the field | | not started |
+| Reviews that map the field | [`subfields/05_reviews_that_map_the_field/DEEP.md`](subfields/05_reviews_that_map_the_field/DEEP.md) | done, batch 11a (2026-11-25) |
 | Sensemaking in defence and safety | | not started |
 | Analyst sensemaking | [`subfields/07_analyst_sensemaking/DEEP.md`](subfields/07_analyst_sensemaking/DEEP.md) | done, batch 8 (2026-11-01) |
 | Manipulated sensemaking | [`subfields/08_manipulated_sensemaking/DEEP.md`](subfields/08_manipulated_sensemaking/DEEP.md) | done, batch 9 (2026-11-09) |

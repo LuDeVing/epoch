@@ -31,7 +31,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | ACT-R: declarative memory | [`subfields/06_act_r_declarative_memory/DEEP.md`](subfields/06_act_r_declarative_memory/DEEP.md) | done, batch 9 (2026-11-09) |
 | ACT-R: production compilation | [`subfields/07_act_r_production_compilation/DEEP.md`](subfields/07_act_r_production_compilation/DEEP.md) | done, batch 9 (2026-11-09) |
 | Hybrid and connectionist (CLARION, Sigma) | [`subfields/08_hybrid_and_connectionist/DEEP.md`](subfields/08_hybrid_and_connectionist/DEEP.md) | done, batch 10 (2026-11-17) |
-| Global workspace, LIDA | | not started |
+| Global workspace, LIDA | [`subfields/09_global_workspace_lida/DEEP.md`](subfields/09_global_workspace_lida/DEEP.md) | done, batch 11a (2026-11-25) |
 | Language agents as architectures | [`subfields/10_language_agents_as_architectures/DEEP.md`](subfields/10_language_agents_as_architectures/DEEP.md) | done, batch 6 (2026-10-31) |
 
 ## Dig into next

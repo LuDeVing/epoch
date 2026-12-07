@@ -23,7 +23,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Subfield | Deep document | Status |
 |---|---|---|
 | Hierarchical predictive coding | [`subfields/01_hierarchical_predictive_coding/DEEP.md`](subfields/01_hierarchical_predictive_coding/DEEP.md) | done, batch 10 (2026-11-17) |
-| Free energy principle | | not started |
+| Free energy principle | [`subfields/02_free_energy_principle/DEEP.md`](subfields/02_free_energy_principle/DEEP.md) | done, batch 11a (2026-11-25) |
 | Active inference decision theory | [`subfields/03_active_inference_decision_theory/DEEP.md`](subfields/03_active_inference_decision_theory/DEEP.md) | done, batch 8 (2026-11-01) |
 | Active inference versus reinforcement learning | [`subfields/04_active_inference_versus_reinforcement_learnin/DEEP.md`](subfields/04_active_inference_versus_reinforcement_learnin/DEEP.md) | done, batch 8 (2026-11-01) |
 | Epistemic value and curiosity | [`subfields/05_epistemic_value_and_curiosity/DEEP.md`](subfields/05_epistemic_value_and_curiosity/DEEP.md) | done, batch 9 (2026-11-09) |

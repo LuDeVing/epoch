@@ -32,7 +32,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Methodologies of discovery | [`subfields/07_methodologies_of_discovery/DEEP.md`](subfields/07_methodologies_of_discovery/DEEP.md) | done, batch 9 (2026-11-09) |
 | Cognitive approaches | [`subfields/08_cognitive_approaches/DEEP.md`](subfields/08_cognitive_approaches/DEEP.md) | done, batch 9 (2026-11-09) |
 | Social epistemology of discovery | [`subfields/09_social_epistemology_of_discovery/DEEP.md`](subfields/09_social_epistemology_of_discovery/DEEP.md) | done, batch 10 (2026-11-17) |
-| Pragmatic logics (early) | | not started |
+| Pragmatic logics (early) | [`subfields/10_pragmatic_logics/DEEP.md`](subfields/10_pragmatic_logics/DEEP.md) | done, batch 11a (2026-11-25) |
 
 ## Dig into next
 

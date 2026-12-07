@@ -1,0 +1,32 @@
+# Pragmatic logics (early): what we don't know and should test
+*Candidates for the schema that are not established. Nothing here goes into SCHEMA.md until its test passes. Source: DEEP.md, claims.jsonl, critique.md in this folder.*
+
+## Test before adding
+| ID | What we don't know | If it works, we add | Schema part | Evidence so far | Test (arms at equal tokens; items; metric) | Add if | Priority |
+|---|---|---|---|---|---|---|---|
+| D01.10-U1 | Does a forced falsification step beat plain extended thinking on a Claude-class agent? | Dual-Goal line in S4: name the complement rule, make one test the guess says will fail | S4 | K07, K23, K24; b04, d03; human-proven, single-source in LLMs, no Claude, no equal-token arm | A plain thinking at budget B; B same plus Dual-Goal wording; 60 2-4-6 rules plus 30 bench induction items; success, I:C | B beats A by 5+ points success, CI excludes 0, no loss on non-2-4-6 items | High |
+| D01.10-U2 | Does listing 3 rivals before testing beat testing the first idea? | S2 rule: write at least 3 rivals, one distinguishing test each | S2/S3 | K02, K28; d11 single-source, no control | A test first idea; B 3 rivals first; C best-of-N at same tokens; 80 tempting-first-answer items; top-1 accuracy | B beats both A and C by 8+ points | High |
+| D01.10-U3 | Does a code-forced re-rank of rivals on new evidence fix anchoring? | S5/S6 trigger: on each new evidence item, re-score rivals | S5/S6 | K10; a21, d09; single-source, reasoning off, only 7 revisions | A free update; B forced re-rank; 60 streaming-evidence items; wrong-to-right minus right-to-wrong; accuracy | B net revisions positive, accuracy up 5+ points, right-to-wrong rises under 3 points | High |
+| D01.10-U4 | Do parsimony and hedge count select explanations better than self-judging on our items? | S7 feature: count concepts, steps and hedges, combine with judge | S7 | K05; a17, d19; single-source, two small datasets, GPT-3.5 era, authors as raters | A self-judge; B judge plus code features; C features only; 100 open-domain pairs; agreement with gold | B beats A by 5+ points on 2 item sets | Med |
+| D01.10-U5 | Should open hypothesis generation run with reasoning off or short? | S0 rule per task type: short for open generation, CoT for derivation | S0/G11 | K11; a20, d10; single-source, small and mid models | A CoT; B short; C short plus sample-and-verify; 5 labelled-data tasks plus 40 open items; held-out accuracy | B or C within 2 points of A at 50% fewer tokens | Med |
+| D01.10-U6 | Does a held-out-kind (consilience) check pick better hypotheses than same-kind fit? | S7/S8 check: test candidate rules on a different kind of case | S7/S8 | K27; d20; no LLM test exists | A same-kind held-out; B different-kind held-out; 50 items with a built second kind; accuracy on a third kind | B beats A by 5+ points | Med |
+| D01.10-U7 | Do explicit causal structures (graph or table, then check) help formal causal questions on Claude? | S2 pattern for causal items: write graph in fixed schema, then verify claim | S2/G5 | K26, K16; d16, d17, c03; single-source, open models | A plain; B CPDAG then check; C code-held graph with local queries; 200 renamed-variable items; F1 vs majority baseline | B beats A by 8+ F1 and holds on renamed items | Med |
+| D01.10-U8 | Is a rival-structure checklist (confounder, collider, reverse) a cut on false causes? | S2 checklist for causal questions | S2 | K15, K19; c24, c07; single-source, older models | A plain; B checklist; 100 items incl. no-cause cases; false-cause rate; accuracy | B false-cause rate down 5+ points without recall loss | Med |
+| D01.10-U9 | Is backward chaining cheaper and more accurate than forward planning on our deep tasks? | O5 default for goal-first problems | O5 | K18; c16, c26; synthetic deduction, garbled figures | A forward; B backward; 80 depth 3-5 items; accuracy; calls per item | B higher accuracy and 20% fewer tokens at depth 3+ | Low |
+| D01.10-U10 | Does a budgeted sequential e-value test keep false positives down in data tasks? | S8 step for tasks with data: sequential test, cap of 3 | S4/S8 | K14; c15, c22; single-source, needs data | A free test and judge; B sequential e-value, cap 3; 40 data items; Type-I at 0.1; power | B Type-I at or under 0.1 where A exceeds it, power not lower by more than 10% | Low |
+| D01.10-U11 | How many code-checked revision rounds pay off? | Keep S5 limit at 2 or raise to 3 | S5 | K13, K25; c21, d12, d13; plateau seen with code feedback only | rounds 1-4 at equal token cap; 60 code-checked items; accuracy by round | Round 3 adds 3+ points over round 2; otherwise keep 2 | Low |
+| D01.10-U12 | Are Kiciman-type semantic causal wins recitation on current models? | Tag name-driven causal answers as "prior only, never proof" | G4/G10 | K17; d14, d15, d18; contested | 300 pairs, original vs scrambled names; accuracy gap | Gap over 15 points: add the tag | Low |
+| D01.10-U13 | Does a Dewey-style suspend-and-list step help beyond S0-S9? | Nothing new unless it beats the current states | S1-S8 | K27, K01; d22; no study, text only | Same as U2 | Decided by U2; not run separately | Low |
+
+## Open questions we cannot test on our bench yet
+- Frontier reasoning models on AbductionBench-style tasks: needs our own run with reasoning on and off, judged by code where possible. The published judge is a model, and the interactive and passive runs had reasoning disabled.
+- Primary human numbers (Wason 1960, Tweney 1980, Gale and Ball 2003 and 2009): need the papers. Only matters for human anchors.
+- Independent replication of the 2026 papers. Model names and ids could not be checked outside the papers. Wait for citations or rerun key numbers on our items.
+- Whether LLM abduction is real or appearance (K22): no bench test. Only operational success is measurable.
+- Items with known rule breadth, to test the Klayman and Ha boundary (positive tests work when the true rule is narrower). Needs a built item set.
+- Different-kind held-out items for a consilience test: we must build them.
+
+## Order to run
+1. D01.10-U1 (forced falsification vs plain thinking at equal tokens): cheap, synthetic task, and it settles the main open gap for a Claude-class model.
+2. D01.10-U2 (3 rivals before testing, with a best-of-N control): tests Dewey's suspended judgment and separates a real effect from extra sampling.
+3. D01.10-U3 (forced re-rank on new evidence): anchoring is the largest reported failure and the fix is a code trigger, so it is cheap.

@@ -37,9 +37,9 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Conformity | [`subfields/06_conformity/DEEP.md`](subfields/06_conformity/DEEP.md) | done, batch 9 (2026-11-09) |
 | Collective intelligence factor c | [`subfields/07_collective_intelligence_factor_c/DEEP.md`](subfields/07_collective_intelligence_factor_c/DEEP.md) | done, batch 10 (2026-11-17) |
 | Disputes over c | [`subfields/08_disputes_over_c/DEEP.md`](subfields/08_disputes_over_c/DEEP.md) | done, batch 10 (2026-11-17) |
-| Group ability and task type | | not started |
+| Group ability and task type | [`subfields/09_group_ability_and_task_type/DEEP.md`](subfields/09_group_ability_and_task_type/DEEP.md) | done, batch 11a (2026-11-25) |
 | Transactive memory and reasoning | [`subfields/10_transactive_memory_and_reasoning/DEEP.md`](subfields/10_transactive_memory_and_reasoning/DEEP.md) | done, batch 9 (2026-11-09) |
-| Mass collaboration, deliberation | | not started |
+| Mass collaboration, deliberation | [`subfields/11_mass_collaboration_deliberation/DEEP.md`](subfields/11_mass_collaboration_deliberation/DEEP.md) | done, batch 11a (2026-11-25) |
 | Theory of mind | | not started |
 
 ## Dig into next

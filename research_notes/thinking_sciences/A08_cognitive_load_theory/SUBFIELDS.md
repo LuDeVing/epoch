@@ -31,7 +31,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Measurement of load | [`subfields/06_measurement_of_load/DEEP.md`](subfields/06_measurement_of_load/DEEP.md) | done, batch 10 (2026-11-17) |
 | Critiques of the three-load model | [`subfields/07_critiques_of_the_three_load_model/DEEP.md`](subfields/07_critiques_of_the_three_load_model/DEEP.md) | done, batch 8 (2026-11-01) |
 | Working-memory limits and chunking | [`subfields/08_working_memory_limits_and_chunking/DEEP.md`](subfields/08_working_memory_limits_and_chunking/DEEP.md) | done, batch 8 (2026-11-01) |
-| Collective working memory and evolutionary educational psychology | | not started |
+| Collective working memory and evolutionary educational psychology | [`subfields/09_collective_working_memory_and_evolutionary_ed/DEEP.md`](subfields/09_collective_working_memory_and_evolutionary_ed/DEEP.md) | done, batch 11a (2026-11-25) |
 | Task-type limits | [`subfields/10_task_type_limits/DEEP.md`](subfields/10_task_type_limits/DEEP.md) | done, batch 9 (2026-11-09) |
 
 ## Dig into next

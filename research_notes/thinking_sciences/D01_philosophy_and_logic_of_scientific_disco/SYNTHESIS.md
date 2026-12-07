@@ -121,3 +121,5 @@ Order to run: T1 first (it says where the loop belongs), then T2 with T3 on the 
 **Audit (code check, 2026-10-31):** D01.06-K06, D01.06-K09, D01.06-K18 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.
 
 **Audit (code check, 2026-11-03):** D01.03-K01 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.
+
+**Audit (code check, 2026-12-07):** D01.10-K24 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.

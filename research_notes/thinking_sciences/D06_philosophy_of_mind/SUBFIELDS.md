@@ -25,7 +25,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 |---|---|---|
 | Theories of mental representation | [`subfields/01_theories_of_mental_representation/DEEP.md`](subfields/01_theories_of_mental_representation/DEEP.md) | done, batch 8 (2026-11-01) |
 | Language of thought | [`subfields/02_language_of_thought/DEEP.md`](subfields/02_language_of_thought/DEEP.md) | done, batch 10 (2026-11-17) |
-| Connectionism and distributed representation | | not started |
+| Connectionism and distributed representation | [`subfields/03_connectionism_and_distributed_representation/DEEP.md`](subfields/03_connectionism_and_distributed_representation/DEEP.md) | done, batch 11a (2026-11-25) |
 | Imagery debate | [`subfields/04_imagery_debate/DEEP.md`](subfields/04_imagery_debate/DEEP.md) | done, batch 9 (2026-11-09) |
 | Computational theory of mind | | not started |
 | Global workspace theory | [`subfields/06_global_workspace_theory/DEEP.md`](subfields/06_global_workspace_theory/DEEP.md) | done, batch 9 (2026-11-09) |

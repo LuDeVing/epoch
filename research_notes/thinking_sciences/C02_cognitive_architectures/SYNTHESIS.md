@@ -123,3 +123,5 @@ Most of these repeat 4b. Only the store rules and the Soar-count point are new.
 **Audit (code check, 2026-11-03):** C02.05-K01, C02.05-K10 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.
 
 **Audit (code check, 2026-11-10):** C02.06-K06, C02.06-K07, C02.06-K15, C02.07-K01, C02.07-K05, C02.07-K08 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.
+
+**Audit (code check, 2026-12-07):** C02.09-K10 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.

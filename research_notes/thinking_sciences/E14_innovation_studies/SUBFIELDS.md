@@ -28,7 +28,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Atypicality versus disruption | [`subfields/05_atypicality_versus_disruption/DEEP.md`](subfields/05_atypicality_versus_disruption/DEEP.md) | done, batch 8 (2026-11-01) |
 | Breakthrough innovation | [`subfields/06_breakthrough_innovation/DEEP.md`](subfields/06_breakthrough_innovation/DEEP.md) | done, batch 9 (2026-11-09) |
 | Novelty measurement | [`subfields/07_novelty_measurement/DEEP.md`](subfields/07_novelty_measurement/DEEP.md) | done, batch 9 (2026-11-09) |
-| Design thinking, stage-gate, open and user innovation | | not started |
+| Design thinking, stage-gate, open and user innovation | [`subfields/08_design_thinking_stage_gate_open_and_user_inno/DEEP.md`](subfields/08_design_thinking_stage_gate_open_and_user_inno/DEEP.md) | done, batch 11a (2026-11-25) |
 
 ## Dig into next
 

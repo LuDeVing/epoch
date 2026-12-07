@@ -28,7 +28,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Premortem and prospective hindsight | [`subfields/05_premortem_and_prospective_hindsight/DEEP.md`](subfields/05_premortem_and_prospective_hindsight/DEEP.md) | done, batch 9 (2026-11-09) |
 | Recognition-primed decision making | [`subfields/06_recognition_primed_decision_making/DEEP.md`](subfields/06_recognition_primed_decision_making/DEEP.md) | done, batch 7 (2026-11-01) |
 | Automated wargaming | [`subfields/07_automated_wargaming/DEEP.md`](subfields/07_automated_wargaming/DEEP.md) | done, batch 9 (2026-11-09) |
-| Red-team failure modes | | not started |
+| Red-team failure modes | [`subfields/08_red_team_failure_modes/DEEP.md`](subfields/08_red_team_failure_modes/DEEP.md) | done, batch 11a (2026-11-25) |
 
 ## Dig into next
 

@@ -31,7 +31,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Cognitive conflict and impasse | [`subfields/06_cognitive_conflict_and_impasse/DEEP.md`](subfields/06_cognitive_conflict_and_impasse/DEEP.md) | done, batch 9 (2026-11-09) |
 | Semantic memory network structure | [`subfields/07_semantic_memory_network_structure/DEEP.md`](subfields/07_semantic_memory_network_structure/DEEP.md) | done, batch 9 (2026-11-09) |
 | Cognitive control and creativity | [`subfields/08_cognitive_control_and_creativity/DEEP.md`](subfields/08_cognitive_control_and_creativity/DEEP.md) | done, batch 10 (2026-11-17) |
-| Incubation, sleep, mood | | not started |
+| Incubation, sleep, mood | [`subfields/09_incubation_sleep_mood/DEEP.md`](subfields/09_incubation_sleep_mood/DEEP.md) | done, batch 11a (2026-11-25) |
 | Individual differences and stimulation | | not started |
 
 ## Dig into next

@@ -27,7 +27,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Novelty and atypicality | [`subfields/02_novelty_and_atypicality/DEEP.md`](subfields/02_novelty_and_atypicality/DEEP.md) | done, batch 5 (2026-10-27) |
 | Knowledge networks | [`subfields/03_knowledge_networks/DEEP.md`](subfields/03_knowledge_networks/DEEP.md) | done, batch 9 (2026-11-09) |
 | Team science | [`subfields/04_team_science/DEEP.md`](subfields/04_team_science/DEEP.md) | done, batch 10 (2026-11-17) |
-| Mentorship and success | | not started |
+| Mentorship and success | [`subfields/05_mentorship_and_success/DEEP.md`](subfields/05_mentorship_and_success/DEEP.md) | done, batch 11a (2026-11-25) |
 | Disruption trends | | not started |
 | Reproducibility and methods | [`subfields/07_reproducibility_and_methods/DEEP.md`](subfields/07_reproducibility_and_methods/DEEP.md) | done, batch 9 (2026-11-09) |
 | Funding and incentives | | not started |

@@ -1,0 +1,33 @@
+# Shared cognition: what we don't know and should test
+*Candidates for the schema that are not established. Nothing here goes into SCHEMA.md until its test passes. Source: DEEP.md, claims.jsonl, critique.md in this folder.*
+
+## Test before adding
+| ID | What we don't know | If it works, we add | Schema part | Evidence so far | Test (arms at equal tokens; items; metric) | Add if | Priority |
+|---|---|---|---|---|---|---|---|
+| F02.04-U1 | Does one agent that lists all facts from separate sub-contexts match full-information accuracy? | Mandatory "list all facts" step before answering when input arrives in pieces | O-gather (S2) | K04, K29; b19, d03, d04; groups only, no single-agent test | Split-profile items (HiddenBench-style, 4 snippets). Arms: read then answer; list all then answer; full profile in one context. Metric: accuracy. | list-all within 0.10 of full profile and at least 0.20 above read-then-answer, CI excludes 0 | High |
+| F02.04-U2 | Does "one reason the leading answer may be wrong" add to fact listing? | Challenge line after listing | O-challenge (S2/S7) | K29; d04 (.037 to .800, 18 tasks, multi-agent), d20; single-source for LLMs | Split-profile items. Arms: list-all; list-all plus one reason leader may be wrong; plain. Metric: accuracy. | at least +0.05 over list-all, CI excludes 0, no drop on non-hidden items | High |
+| F02.04-U3 | Do source or authorship tags in retrieved evidence or prior drafts hurt a single agent? | Strip tags in input hygiene | S1 / G5 | K28; d06 (+13 to +24 points, small open models); single-source | Multi-source evidence items. Arms: tags kept; tags stripped. Metric: accuracy. | at least +3 points, CI excludes 0 | High |
+| F02.04-U4 | Facts first or answer first: does stating a leaning early blunt later evidence use? | Fixed order: facts before any leaning | S2 | K26; d21, d20 (human only); LLM untested | Hidden-profile and conflicting-evidence items. Arms: facts-first; answer-first; no instruction. Metric: accuracy, share of facts used. | facts-first at least +0.03, CI excludes 0 | Med |
+| F02.04-U5 | Does a simulated reader or user with a validation stage help when there is no second agent? | Reader-simulation operator with check | O-model-others | K19, K31; d18 (STSS 39.4 to 73.9; without stage 3 57.8), c01 vs d17 null | Writing, explanation or social items with a code or rubric check. Arms: plain; simulate reader and validate; simulate without validate. Metric: pass rate. | validated arm at least +5 points over plain and over unvalidated | Med |
+| F02.04-U6 | Does model or persona diversity help when only one model family is available? | Persona or mixed-model voters (barred by G4 now) | O-diversify | K11, K25; d13 negative (-2.1 to -4.4), a23 positive (+6.4% to +8.2%, two models); contested | Reasoning items. Arms: same-model k samples plus vote; personas plus vote; mixed models plus vote. Metric: accuracy. | diverse arm beats same-model by at least +2 points, CI excludes 0, on 3 sets | Low |
+| F02.04-U7 | Does gating a second pass on split samples beat always revising? | Escalate only when samples split | G1 / S6 | K30; d14, d15; two small-model sources | Mixed-difficulty items. Arms: no revision; always revise; revise only when the vote splits (under 60% agree). Metric: accuracy, correct-to-wrong flips. | gate has fewer flips and accuracy at least equal to always-revise at fewer tokens | High |
+| F02.04-U8 | Does retrieval of past successful traces help our agent? | Trace memory with reranking | memory | K17; b29 (ALFWorld .471 to .643), d09, c27; two benchmarks only | Repeated problem families. Arms: none; plain similarity retrieval; trained rerank. Metric: success per token. | at least +5 points success and not worse per token | Med |
+| F02.04-U9 | Does a who-knows-what index beat plain retrieval? | Transactive index over memory | memory | K32; no ablation exists (d09) | Same set as U8. Arms: plain retrieval; indexed by problem type or skill. Metric: success per token. | at least +3 points over plain retrieval, CI excludes 0 | Low |
+| F02.04-U10 | Does routing by decomposability help? | Router: split only parallel tasks | G / S0 | K13; c14, c15; single-source, multi-agent | Tasks labelled parallel or sequential. Arms: single; forced split; routed. Metric: accuracy at equal tokens. | routed at least equal to single on both types and above forced split on sequential by 5 points | Low |
+| F02.04-U11 | Does a code integration step (equal-weight tally) after listing close the decision gap? | Tally step in S4/S7 | O-gather plus G5 | K27; d07 (86% extra weight on wrong option; 23% vs 31%) | Hidden-profile items. Arms: list then decide freely; list then code tally. Metric: accuracy. | tally at least +0.05, CI excludes 0 | Med |
+| F02.04-U12 | Does a code check on any answer that changes between drafts catch an injected false claim? | Flip-check rule | G4 / S8 | K10, K20; b28 (72.5% to 14.2%), d11 | Items with one injected false claim in one draft. Arms: no check; check on changed answers. Metric: final accuracy, detection rate. | recovers at least half the lost accuracy | Med |
+| F02.04-U13 | Does reserving thinking room after gathering raise accuracy? | Budget rule: fixed share of tokens for reasoning after evidence gathering | G11 | d03, d15; small open models | Long-evidence items. Arms: 20/50/80% of tokens on gathering. Metric: accuracy. | best arm at least +3 points over default split | Low |
+
+## Open questions we cannot test on our bench yet
+- Human hidden-profile groups with an LLM facilitator (Cordova vs Alsobay conflict): needs human participants; unblocked by a platform study.
+- Frontier-model equal-compute audits (2025-2026 models): most audits used 3-12B models; unblocked by running our own debate-vs-vote test on our models.
+- Exact Lu et al. 2012 odds ratio, CI and moderators: needs the paywalled full text.
+- Flint 2026 primary source: not found; needs a search or the authors' preprint.
+- Whether the martingale argument for debate fails when agents hold different private information.
+- Whether a collective-intelligence factor exists for LLM groups: needs large multi-agent task batteries; low value for one agent.
+- Why the dissent effect is model-specific: needs per-model sweeps.
+
+## Order to run
+1. F02.04-U1 (single-agent fact listing on split profiles): largest expected gain, cheap, and no study has tested it.
+2. F02.04-U7 (escalation gate on split vote): small to run, bears directly on G1 and on correct-to-wrong flips.
+3. F02.04-U3 (strip source tags): cheapest ablation, large reported effect (+13 to +24 points) from one source.

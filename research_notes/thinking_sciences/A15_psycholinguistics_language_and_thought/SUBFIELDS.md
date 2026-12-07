@@ -33,9 +33,9 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Question wording and presupposition | [`subfields/04_question_wording_and_presupposition/DEEP.md`](subfields/04_question_wording_and_presupposition/DEEP.md) | done, batch 5 (2026-10-27) |
 | Thinking for speaking | [`subfields/05_thinking_for_speaking/DEEP.md`](subfields/05_thinking_for_speaking/DEEP.md) | done, batch 10 (2026-11-17) |
 | Whorfian psychophysics | [`subfields/06_whorfian_psychophysics/DEEP.md`](subfields/06_whorfian_psychophysics/DEEP.md) | done, batch 10 (2026-11-17) |
-| Cross-language domains | | not started |
+| Cross-language domains | [`subfields/07_cross_language_domains/DEEP.md`](subfields/07_cross_language_domains/DEEP.md) | done, batch 11a (2026-11-25) |
 | Language as a tool for relations | [`subfields/08_language_as_a_tool_for_relations/DEEP.md`](subfields/08_language_as_a_tool_for_relations/DEEP.md) | done, batch 8 (2026-11-01) |
-| Language of thought | | not started |
+| Language of thought | [`subfields/09_language_of_thought/DEEP.md`](subfields/09_language_of_thought/DEEP.md) | done, batch 11a (2026-11-25) |
 | Pragmatics and shallow comprehension | [`subfields/10_pragmatics_and_shallow_comprehension/DEEP.md`](subfields/10_pragmatics_and_shallow_comprehension/DEEP.md) | done, batch 9 (2026-11-09) |
 
 ## Dig into next

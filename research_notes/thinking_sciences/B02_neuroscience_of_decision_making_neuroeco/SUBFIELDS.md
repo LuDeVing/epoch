@@ -27,7 +27,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Valuation and common currency | [`subfields/01_valuation_and_common_currency/DEEP.md`](subfields/01_valuation_and_common_currency/DEEP.md) | done, batch 10 (2026-11-17) |
 | Reward prediction error learning | [`subfields/02_reward_prediction_error_learning/DEEP.md`](subfields/02_reward_prediction_error_learning/DEEP.md) | done, batch 10 (2026-11-17) |
 | Model-based versus model-free control | [`subfields/03_model_based_versus_model_free_control/DEEP.md`](subfields/03_model_based_versus_model_free_control/DEEP.md) | done, batch 6 (2026-10-31) |
-| Habits versus goal-directed action | | not started |
+| Habits versus goal-directed action | [`subfields/04_habits_versus_goal_directed_action/DEEP.md`](subfields/04_habits_versus_goal_directed_action/DEEP.md) | done, batch 11a (2026-11-25) |
 | Exploration and exploitation | [`subfields/05_exploration_and_exploitation/DEEP.md`](subfields/05_exploration_and_exploitation/DEEP.md) | done, batch 7 (2026-11-01) |
 | Expected value of control | [`subfields/06_expected_value_of_control/DEEP.md`](subfields/06_expected_value_of_control/DEEP.md) | done, batch 5 (2026-10-27) |
 | Evidence accumulation | [`subfields/07_evidence_accumulation/DEEP.md`](subfields/07_evidence_accumulation/DEEP.md) | done, batch 7 (2026-11-01) |

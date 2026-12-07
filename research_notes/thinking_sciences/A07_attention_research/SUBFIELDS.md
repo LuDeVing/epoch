@@ -28,8 +28,8 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Attentional capture, bottom-up versus top-down | [`subfields/04_attentional_capture_bottom_up_versus_top_dow/DEEP.md`](subfields/04_attentional_capture_bottom_up_versus_top_dow/DEEP.md) | done, batch 5 (2026-10-27) |
 | Three attention networks | [`subfields/05_three_attention_networks/DEEP.md`](subfields/05_three_attention_networks/DEEP.md) | done, batch 10 (2026-11-17) |
 | Attentional control theory and executive functions | [`subfields/06_attentional_control_theory_and_executive_func/DEEP.md`](subfields/06_attentional_control_theory_and_executive_func/DEEP.md) | done, batch 8 (2026-11-01) |
-| Feature integration and visual search | | not started |
-| Divided and sustained attention | | not started |
+| Feature integration and visual search | [`subfields/07_feature_integration_and_visual_search/DEEP.md`](subfields/07_feature_integration_and_visual_search/DEEP.md) | done, batch 11a (2026-11-25) |
+| Divided and sustained attention | [`subfields/08_divided_and_sustained_attention/DEEP.md`](subfields/08_divided_and_sustained_attention/DEEP.md) | done, batch 11a (2026-11-25) |
 | Developmental and cultural attention | | not started |
 
 ## Dig into next

@@ -32,7 +32,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Calibration and overconfidence | [`subfields/07_calibration_and_overconfidence/DEEP.md`](subfields/07_calibration_and_overconfidence/DEEP.md) | done, batch 9 (2026-11-09) |
 | Expert judgment and forecasting | [`subfields/08_expert_judgment_and_forecasting/DEEP.md`](subfields/08_expert_judgment_and_forecasting/DEEP.md) | done, batch 7 (2026-11-01) |
 | Dual-process accounts of judgment | [`subfields/09_dual_process_accounts_of_judgment/DEEP.md`](subfields/09_dual_process_accounts_of_judgment/DEEP.md) | done, batch 10 (2026-11-17) |
-| Intertemporal and social choice | | not started |
+| Intertemporal and social choice | [`subfields/10_intertemporal_and_social_choice/DEEP.md`](subfields/10_intertemporal_and_social_choice/DEEP.md) | done, batch 11a (2026-11-25) |
 
 ## Dig into next
 

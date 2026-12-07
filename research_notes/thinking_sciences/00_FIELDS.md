@@ -33,6 +33,12 @@ Subfields are researched in batches. Each gets a folder `<field>/subfields/NN_sl
 | 3 | 2026-10-26 | Top 2 subfields of A02, A04, A12, C01, C02, C09, E06, E08, E09, E10 (20 subfields), plus a `SYNTHESIS.md` for each of these fields | each field's `SUBFIELDS.md`, section "Deep research" |
 | 4 | 2026-10-26 | Top 2 subfields of A09, A11, C03, C04, C05, C06, C07, D01, E04, E16 (20 subfields), plus a `SYNTHESIS.md` for each field | each field's `SUBFIELDS.md`, section "Deep research" |
 | 5 | 2026-10-27 | Top High subfield of 37 more fields: A03, A05, A06, A07, A08, A10, A13, A14, A15, A16, A17, A18, A20, B01, B02, B04, B05, C08, C10, C11, C12, D02, D03, D04, D05, D07, E01, E02, E03, E05, E07, E11, E12, E13, E14, E15, E18 (37 subfields). No field syntheses: everything is merged once after the full research | each field's `SUBFIELDS.md`, section "Deep research" |
+| 6 | 2026-10-31 | Next High subfield of 50 fields (150 subfields total) | each field's `SUBFIELDS.md`, section "Deep research" |
+| 7 | 2026-11-01 | All 94 remaining High subfields plus 6 Med (250 total) | each field's `SUBFIELDS.md`, section "Deep research" |
+| 8 | 2026-11-03 | First 100 Med subfields over 64 fields (350 total) | each field's `SUBFIELDS.md`, section "Deep research" |
+| 9 | 2026-11-10 | Productive failure plus 99 Med subfields over 50 fields (450 total) | each field's `SUBFIELDS.md`, section "Deep research" |
+| 10 | 2026-11-20 | Last 25 Med plus first 75 Low subfields (550 total) | each field's `SUBFIELDS.md`, section "Deep research" |
+| 11a | 2026-12-07 | 44 Low subfields over 39 fields (594 total). Source audit: 244 of 374 established claims confirmed, 107 reworded, 23 downgraded | each field's `SUBFIELDS.md`, section "Deep research" |
 
 ---
 

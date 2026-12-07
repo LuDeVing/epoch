@@ -35,7 +35,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Gestalt roots and fixation | [`subfields/06_gestalt_roots_and_fixation/DEEP.md`](subfields/06_gestalt_roots_and_fixation/DEEP.md) | done, batch 8 (2026-11-01) |
 | Dual-process and three-process accounts | [`subfields/07_dual_process_and_three_process_accounts/DEEP.md`](subfields/07_dual_process_and_three_process_accounts/DEEP.md) | done, batch 10 (2026-11-17) |
 | Stage model and incubation | [`subfields/08_stage_model_and_incubation/DEEP.md`](subfields/08_stage_model_and_incubation/DEEP.md) | done, batch 10 (2026-11-17) |
-| Neuroscience and individual differences | | not started |
+| Neuroscience and individual differences | [`subfields/09_neuroscience_and_individual_differences/DEEP.md`](subfields/09_neuroscience_and_individual_differences/DEEP.md) | done, batch 11a (2026-11-25) |
 | Methods and measurement | [`subfields/10_methods_and_measurement/DEEP.md`](subfields/10_methods_and_measurement/DEEP.md) | done, batch 9 (2026-11-09) |
 
 ## Dig into next

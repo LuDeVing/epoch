@@ -40,7 +40,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Fault localisation and repair | [`subfields/07_fault_localisation_and_repair/DEEP.md`](subfields/07_fault_localisation_and_repair/DEEP.md) | done, batch 7 (2026-11-01) |
 | Novices and education | [`subfields/08_novices_and_education/DEEP.md`](subfields/08_novices_and_education/DEEP.md) | done, batch 10 (2026-11-17) |
 | LLM debugging | [`subfields/09_llm_debugging/DEEP.md`](subfields/09_llm_debugging/DEEP.md) | done, batch 3 (2026-10-26) |
-| Verbalisation (rubber duck) | | not started |
+| Verbalisation (rubber duck) | [`subfields/10_verbalisation/DEEP.md`](subfields/10_verbalisation/DEEP.md) | done, batch 11a (2026-11-25) |
 
 ## Dig into next
 

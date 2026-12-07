@@ -27,7 +27,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Scenario evidence | [`subfields/03_scenario_evidence/DEEP.md`](subfields/03_scenario_evidence/DEEP.md) | done, batch 9 (2026-11-09) |
 | Planning-performance research | [`subfields/04_planning_performance_research/DEEP.md`](subfields/04_planning_performance_research/DEEP.md) | done, batch 7 (2026-11-01) |
 | Planned versus emergent strategy | [`subfields/05_planned_versus_emergent_strategy/DEEP.md`](subfields/05_planned_versus_emergent_strategy/DEEP.md) | done, batch 9 (2026-11-09) |
-| Ten schools of strategy formation | | not started |
+| Ten schools of strategy formation | [`subfields/06_ten_schools_of_strategy_formation/DEEP.md`](subfields/06_ten_schools_of_strategy_formation/DEEP.md) | done, batch 11a (2026-11-25) |
 | Analysis tools | | not started |
 | Managerial cognition and decision processes | | not started |
 | Assumption testing | [`subfields/09_assumption_testing/DEEP.md`](subfields/09_assumption_testing/DEEP.md) | done, batch 10 (2026-11-17) |
