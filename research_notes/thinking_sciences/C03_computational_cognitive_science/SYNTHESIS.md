@@ -132,3 +132,5 @@ Suggested order: T7 and T8 (no or cheap model calls) first, then T6, then T1 wit
 **Audit (code check, 2026-11-03):** C03.01-K13, C03.09-K02, C03.09-K03, C03.09-K07, C03.09-K23 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.
 
 **Audit (code check, 2026-11-20):** C03.07-K01, C03.07-K04, C03.07-K05, C03.07-K10, C03.07-K15 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.
+
+**Audit (code check, 2026-12-07):** C03.10-K11 had only one opened source and are now single-source, not established. Treat their rows above as unconfirmed.

@@ -28,8 +28,8 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Planning-performance research | [`subfields/04_planning_performance_research/DEEP.md`](subfields/04_planning_performance_research/DEEP.md) | done, batch 7 (2026-11-01) |
 | Planned versus emergent strategy | [`subfields/05_planned_versus_emergent_strategy/DEEP.md`](subfields/05_planned_versus_emergent_strategy/DEEP.md) | done, batch 9 (2026-11-09) |
 | Ten schools of strategy formation | [`subfields/06_ten_schools_of_strategy_formation/DEEP.md`](subfields/06_ten_schools_of_strategy_formation/DEEP.md) | done, batch 11a (2026-11-25) |
-| Analysis tools | | not started |
-| Managerial cognition and decision processes | | not started |
+| Analysis tools | [`subfields/07_analysis_tools/DEEP.md`](subfields/07_analysis_tools/DEEP.md) | done, batch 11b (2026-12-07) |
+| Managerial cognition and decision processes | [`subfields/08_managerial_cognition_and_decision_processes/DEEP.md`](subfields/08_managerial_cognition_and_decision_processes/DEEP.md) | done, batch 11b (2026-12-07) |
 | Assumption testing | [`subfields/09_assumption_testing/DEEP.md`](subfields/09_assumption_testing/DEEP.md) | done, batch 10 (2026-11-17) |
 
 ## Dig into next

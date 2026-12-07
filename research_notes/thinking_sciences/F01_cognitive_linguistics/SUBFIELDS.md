@@ -32,9 +32,9 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Frame semantics | [`subfields/06_frame_semantics/DEEP.md`](subfields/06_frame_semantics/DEEP.md) | done, batch 10 (2026-11-17) |
 | Force dynamics | [`subfields/07_force_dynamics/DEEP.md`](subfields/07_force_dynamics/DEEP.md) | done, batch 10 (2026-11-17) |
 | Prototype theory and categorisation | [`subfields/08_prototype_theory_and_categorisation/DEEP.md`](subfields/08_prototype_theory_and_categorisation/DEEP.md) | done, batch 11a (2026-11-25) |
-| Cognitive grammar and construction grammar | | not started |
-| Usage-based and connectionist models | | not started |
-| Embodiment and image schemas | | not started |
+| Cognitive grammar and construction grammar | [`subfields/09_cognitive_grammar_and_construction_grammar/DEEP.md`](subfields/09_cognitive_grammar_and_construction_grammar/DEEP.md) | done, batch 11b (2026-12-07) |
+| Usage-based and connectionist models | [`subfields/10_usage_based_and_connectionist_models/DEEP.md`](subfields/10_usage_based_and_connectionist_models/DEEP.md) | done, batch 11b (2026-12-07) |
+| Embodiment and image schemas | [`subfields/11_embodiment_and_image_schemas/DEEP.md`](subfields/11_embodiment_and_image_schemas/DEEP.md) | done, batch 11b (2026-12-07) |
 
 ## Dig into next
 

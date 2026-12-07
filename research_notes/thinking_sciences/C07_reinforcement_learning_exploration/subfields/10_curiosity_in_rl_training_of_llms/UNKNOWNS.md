@@ -1,0 +1,38 @@
+# Curiosity in RL training of LLMs: what we don't know and should test
+
+*Candidates for the schema that are not established. Nothing here goes into SCHEMA.md until its test passes. Source: DEEP.md, claims.jsonl, critique.md in this folder.*
+
+Protocol for every row: at least 5 seeds, at least 100 items per cell, two model families, a random-choice control arm, bootstrap 95% intervals. "Win" means the lower bound of the interval is above zero.
+
+## Test before adding
+
+| ID | What we don't know | If it works, we add | Schema part | Evidence so far | Test (arms at equal tokens; items; metric) | Add if | Priority |
+|---|---|---|---|---|---|---|---|
+| C07.10-U1 | Does branching only at high-uncertainty steps beat uniform resampling | "Resample at forks" rule in S6 and the O tree | S3, S6, O tree, G12 | K07 (training, established); K23 (EAGer, single-source, 30 problems, no adaptive-vote baseline) | A plain samples; B resample at uncertain steps; C resample at random steps. ARC and BrainTeaser items with plain pass 20 to 70%. Solve rate and pass@8 | B beats A and C by 2+ points, interval above 0, on both families | High |
+| C07.10-U2 | Is novelty-seeking better kept apart from selection (explore wide, then checker-only pick) than mixed into one score | Two-phase S3 then S7; novelty never enters the selection score | S3, S7, G8 | K21 (ExpDis, single-source, small models); novelty in reward lowered accuracy at all weights, 3 seeds (d02) | A mixed novelty plus checker score; B wide novelty pass then checker-only selection; C plain best-of-N. Open-mode and ARC items. Solve rate and distinct candidates | B beats C by 2+ points and A is not above C | High |
+| C07.10-U3 | Does early stop on agreement, with saved tokens moved to unsolved items, beat adaptive majority vote | Per-item budget move in G12 | G12 | K23 (EAGer saves 59 to 64% tokens vs full parallel; no vote baseline) | A fixed N; B early stop plus reallocation; C adaptive majority vote. Mixed-difficulty set of 200+. Solve rate at equal total tokens | B beats C by 2+ points, or equals it with 20%+ fewer tokens | High |
+| C07.10-U4 | Does a strategy-first step (high-temperature plan, low-temperature act, failed plans shown) beat plain resampling | Strategy-then-act in S3; failed-strategy list in memory | S3, O tree, memory | K18 (SGE 3 seeds, about 11% relative over base max pass@k; token bonuses did not); single-source | A plain resample; B strategy then act with failures shown; C same with failures hidden. Multi-step or agent items. Solve rate; repeated-action rate | B beats A by 5% relative or more, and B beats C | High |
+| C07.10-U5 | Does confidence stop tracking correctness over many reasoning rounds in a prompt-only agent | A calibration monitor that stops trusting confidence after round k | G10, S9 log | K17 (established for training: Qwen and Llama, d07); prompt-only untested | Log confidence and correctness per round for long runs; AUROC at rounds 1, 3, 5 on 300+ items. Observational, plus A trust confidence vs B ignore it in S7 | AUROC drops by 0.05 or more across rounds; adopt monitor only if B beats A | Med |
+| C07.10-U6 | Is a novelty phase useful only if short and early (decay) | A budgeted novelty phase: first third of attempts only | G12, S3 | K03 (CDE no-decay gave zero gain; single-source, Table 2 conflicts with Table 1) | A novelty prompt on all attempts; B on first third; C none. Hard items (plain pass under 30%). Solve rate; answer diversity | B beats C by 2+ points and A does not | Med |
+| C07.10-U7 | Does a code-enforced repeat-state block cut looping in tool-using runs | Repeat detector in S4 and S6 | S4, S6 | K18 (state-repeat penalty: 45.31% to 11.53% repeats, WebShop 65.0 to 78.3; one checkpoint, no intervals) | A plain; B code blocks a repeated invalid state and requests a different action. Tool or agent items. Repeat rate; success | Repeat rate halves and success rises 3+ points | Med |
+| C07.10-U8 | Do failed attempts shown as "do not repeat" beat success-only exemplars at equal tokens | Failure-context rule in S5 and S6 | S5, S6, memory | K16 (established in training: NSR, pass@k training, unlikeliness reward); not tested as prompt context | A failures as do-not-repeat; B successes only; C none. S5 and S6 items. Solve rate; diversity | A beats B by 2+ points | Med |
+| C07.10-U9 | Do scaffold gains survive a second model family and a random-choice control | A required "two families plus random control" gate in G7 | G7 | K10 (established: random reward +21.4 on Qwen-Math, none on Llama or OLMo); K19 (random-token control matches Clip-Cov) | Re-run the current scaffold wins on a non-Qwen family with a random-step arm. Solve rate | Any win that vanishes on the second family or matches the random arm is tagged [family-specific] or removed | High |
+| C07.10-U10 | Is "sample efficiency at large k" the right yardstick for scaffold search, given RLVR narrows pass@k | Report pass@k (k up to 32) beside pass@1 for every scaffold arm | G7, G12 | K08 and K09 (contested: Yue vs ProRL) | Plain sampling vs scaffold at equal tokens, pass@1, pass@8, pass@32 on 200+ items | Scaffold gains at k=1 but loses at k=32 means it only sharpens; record and gate "search" use by this | Low |
+| C07.10-U11 | Does a lower-temperature, structured-diversity arm beat a higher-temperature arm | Rule: diversity from named strategies, never from temperature | S3 | K06 (established: plain entropy bonus weak); K07 (temperature at forks only helps, figure only) | A temperature raised everywhere; B temperature raised at forks only; C named strategies at fixed temperature. Equal tokens. Solve rate; distinct answers | C beats A by 2+ points; B tested only if C fails | Med |
+| C07.10-U12 | Is a failed-embedding-dedupe replaced well by label-based dedupe | Label registry of tried approaches | O tree, memory | K11 (established: hash counts on embeddings collapse) | A embedding-similarity dedupe; B explicit label dedupe; C none. Idea-tree items. Distinct operators applied; solve rate | B beats A and C by 2+ points | Low |
+
+## Open questions we cannot test on our bench yet
+
+- Does any exploration bonus (CDE, MERCI, IMAGINE) help on a non-Qwen family with seeds? Needs a training rig; our bench has none. Unblock: a small open RLVR run (1.5B to 4B) on two families, or wait for a replication.
+- Head-to-head of CDE, MERCI, IMAGINE and Clip-Cov on one model and data set. Needs training; not our scope.
+- Is a decayed bonus only an early-speed effect? Needs CDE run to convergence against plain GRPO.
+- Does ProRL's pass@k expansion replicate independently, and which ingredient matters? Needs long training.
+- Exploration and curiosity in non-verifiable tasks. No evidence opened (search budget ran out). Unblock: a literature pass on open-ended generation, novelty search and LLM judges, then a bench with a human or execution-based novelty check (G8).
+- Hidden-state exploration (effective rank) as a predictor of scaffold diversity: needs model internals; unavailable through an API.
+- Whether strategy-space results hold above 1.5B with intervals: needs the original authors' code or a new run.
+
+## Order to run
+
+1. C07.10-U9 (second family plus random control): cheapest, and it protects every other test from the Qwen-prior trap that dominates this field.
+2. C07.10-U2 (explore wide, then checker-only select): the one structural result that held on a non-Qwen model, and a mixed novelty score is a known failure.
+3. C07.10-U3 (early stop plus reallocation vs adaptive majority vote): the only inference-time result with a large token saving, and the missing baseline decides whether it is real.

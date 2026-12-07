@@ -28,8 +28,8 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Systematic review of SAT evidence | [`subfields/04_systematic_review_of_sat_evidence/DEEP.md`](subfields/04_systematic_review_of_sat_evidence/DEEP.md) | done, batch 9 (2026-11-09) |
 | Layout and presentation | [`subfields/05_layout_and_presentation/DEEP.md`](subfields/05_layout_and_presentation/DEEP.md) | done, batch 9 (2026-11-09) |
 | Red teaming | [`subfields/06_red_teaming/DEEP.md`](subfields/06_red_teaming/DEEP.md) | done, batch 11a (2026-11-25) |
-| Cognitive bias in analysis | | not started |
-| Probability language | | not started |
+| Cognitive bias in analysis | [`subfields/07_cognitive_bias_in_analysis/DEEP.md`](subfields/07_cognitive_bias_in_analysis/DEEP.md) | done, batch 11b (2026-12-07) |
+| Probability language | [`subfields/08_probability_language/DEEP.md`](subfields/08_probability_language/DEEP.md) | done, batch 11b (2026-12-07) |
 | Forecast accuracy of analysts | [`subfields/09_forecast_accuracy_of_analysts/DEEP.md`](subfields/09_forecast_accuracy_of_analysts/DEEP.md) | done, batch 6 (2026-10-31) |
 
 ## Dig into next

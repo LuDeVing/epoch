@@ -26,7 +26,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Anomaly handling and fixation | [`subfields/03_anomaly_handling_and_fixation/DEEP.md`](subfields/03_anomaly_handling_and_fixation/DEEP.md) | done, batch 3 (2026-10-26) |
 | Weick's organisational sensemaking | [`subfields/04_weick_s_organisational_sensemaking/DEEP.md`](subfields/04_weick_s_organisational_sensemaking/DEEP.md) | done, batch 10 (2026-11-17) |
 | Reviews that map the field | [`subfields/05_reviews_that_map_the_field/DEEP.md`](subfields/05_reviews_that_map_the_field/DEEP.md) | done, batch 11a (2026-11-25) |
-| Sensemaking in defence and safety | | not started |
+| Sensemaking in defence and safety | [`subfields/06_sensemaking_in_defence_and_safety/DEEP.md`](subfields/06_sensemaking_in_defence_and_safety/DEEP.md) | done, batch 11b (2026-12-07) |
 | Analyst sensemaking | [`subfields/07_analyst_sensemaking/DEEP.md`](subfields/07_analyst_sensemaking/DEEP.md) | done, batch 8 (2026-11-01) |
 | Manipulated sensemaking | [`subfields/08_manipulated_sensemaking/DEEP.md`](subfields/08_manipulated_sensemaking/DEEP.md) | done, batch 9 (2026-11-09) |
 

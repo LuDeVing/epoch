@@ -35,9 +35,9 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Prospection and mental time travel | [`subfields/05_prospection_and_mental_time_travel/DEEP.md`](subfields/05_prospection_and_mental_time_travel/DEEP.md) | done, batch 10 (2026-11-17) |
 | Social cognition in animals | [`subfields/06_social_cognition_in_animals/DEEP.md`](subfields/06_social_cognition_in_animals/DEEP.md) | done, batch 10 (2026-11-17) |
 | Insight in animals | [`subfields/07_insight_in_animals/DEEP.md`](subfields/07_insight_in_animals/DEEP.md) | done, batch 11a (2026-11-25) |
-| Learning theory | | not started |
+| Learning theory | [`subfields/08_learning_theory/DEEP.md`](subfields/08_learning_theory/DEEP.md) | done, batch 11b (2026-12-07) |
 | Methods: parsimony | [`subfields/09_methods_parsimony/DEEP.md`](subfields/09_methods_parsimony/DEEP.md) | done, batch 7 (2026-11-01) |
-| Evolution and convergence | | not started |
+| Evolution and convergence | [`subfields/10_evolution_and_convergence/DEEP.md`](subfields/10_evolution_and_convergence/DEEP.md) | done, batch 11b (2026-12-07) |
 | Relational reasoning gap | [`subfields/11_relational_reasoning_gap/DEEP.md`](subfields/11_relational_reasoning_gap/DEEP.md) | done, batch 8 (2026-11-01) |
 
 ## Dig into next

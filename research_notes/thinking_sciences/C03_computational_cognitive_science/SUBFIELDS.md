@@ -32,7 +32,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Probabilistic programming | [`subfields/07_probabilistic_programming/DEEP.md`](subfields/07_probabilistic_programming/DEEP.md) | done, batch 10 (2026-11-17) |
 | Intuitive theories and simulation | [`subfields/08_intuitive_theories_and_simulation/DEEP.md`](subfields/08_intuitive_theories_and_simulation/DEEP.md) | done, batch 11a (2026-11-25) |
 | Metacognition models | [`subfields/09_metacognition_models/DEEP.md`](subfields/09_metacognition_models/DEEP.md) | done, batch 8 (2026-11-01) |
-| LLMs as cognitive subjects | | not started |
+| LLMs as cognitive subjects | [`subfields/10_llms_as_cognitive_subjects/DEEP.md`](subfields/10_llms_as_cognitive_subjects/DEEP.md) | done, batch 11b (2026-12-07) |
 
 ## Dig into next
 

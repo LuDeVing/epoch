@@ -32,7 +32,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Intuitionistic and constructive logic | [`subfields/07_intuitionistic_and_constructive_logic/DEEP.md`](subfields/07_intuitionistic_and_constructive_logic/DEEP.md) | done, batch 11a (2026-11-25) |
 | Logic programming and knowledge representation | [`subfields/08_logic_programming_and_knowledge_representatio/DEEP.md`](subfields/08_logic_programming_and_knowledge_representatio/DEEP.md) | done, batch 9 (2026-11-09) |
 | Inductive logic and ILP | [`subfields/09_inductive_logic_and_ilp/DEEP.md`](subfields/09_inductive_logic_and_ilp/DEEP.md) | done, batch 9 (2026-11-09) |
-| Computability and complexity | | not started |
+| Computability and complexity | [`subfields/10_computability_and_complexity/DEEP.md`](subfields/10_computability_and_complexity/DEEP.md) | done, batch 11b (2026-12-07) |
 
 ## Dig into next
 

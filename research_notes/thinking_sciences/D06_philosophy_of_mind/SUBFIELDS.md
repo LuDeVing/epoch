@@ -27,12 +27,12 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Language of thought | [`subfields/02_language_of_thought/DEEP.md`](subfields/02_language_of_thought/DEEP.md) | done, batch 10 (2026-11-17) |
 | Connectionism and distributed representation | [`subfields/03_connectionism_and_distributed_representation/DEEP.md`](subfields/03_connectionism_and_distributed_representation/DEEP.md) | done, batch 11a (2026-11-25) |
 | Imagery debate | [`subfields/04_imagery_debate/DEEP.md`](subfields/04_imagery_debate/DEEP.md) | done, batch 9 (2026-11-09) |
-| Computational theory of mind | | not started |
+| Computational theory of mind | [`subfields/05_computational_theory_of_mind/DEEP.md`](subfields/05_computational_theory_of_mind/DEEP.md) | done, batch 11b (2026-12-07) |
 | Global workspace theory | [`subfields/06_global_workspace_theory/DEEP.md`](subfields/06_global_workspace_theory/DEEP.md) | done, batch 9 (2026-11-09) |
-| Other consciousness theories | | not started |
+| Other consciousness theories | [`subfields/07_other_consciousness_theories/DEEP.md`](subfields/07_other_consciousness_theories/DEEP.md) | done, batch 11b (2026-12-07) |
 | Metacognition and higher-order representation | [`subfields/08_metacognition_and_higher_order_representation/DEEP.md`](subfields/08_metacognition_and_higher_order_representation/DEEP.md) | done, batch 9 (2026-11-09) |
 | Extended and situated mind | [`subfields/09_extended_and_situated_mind/DEEP.md`](subfields/09_extended_and_situated_mind/DEEP.md) | done, batch 10 (2026-11-17) |
-| Mental causation and reasons | | not started |
+| Mental causation and reasons | [`subfields/10_mental_causation_and_reasons/DEEP.md`](subfields/10_mental_causation_and_reasons/DEEP.md) | done, batch 11b (2026-12-07) |
 
 ## Dig into next
 

@@ -32,7 +32,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Planning by tree search with pruning | [`subfields/07_planning_by_tree_search_with_pruning/DEEP.md`](subfields/07_planning_by_tree_search_with_pruning/DEEP.md) | done, batch 5 (2026-10-27) |
 | Hierarchical planning, options, subgoal discovery | [`subfields/08_hierarchical_planning_options_subgoal_discove/DEEP.md`](subfields/08_hierarchical_planning_options_subgoal_discove/DEEP.md) | done, batch 7 (2026-11-01) |
 | Hippocampal sweeps and vicarious trial and error | [`subfields/09_hippocampal_sweeps_and_vicarious_trial_and_er/DEEP.md`](subfields/09_hippocampal_sweeps_and_vicarious_trial_and_er/DEEP.md) | done, batch 11a (2026-11-25) |
-| Pathology of replay | | not started |
+| Pathology of replay | [`subfields/10_pathology_of_replay/DEEP.md`](subfields/10_pathology_of_replay/DEEP.md) | done, batch 11b (2026-12-07) |
 
 ## Dig into next
 

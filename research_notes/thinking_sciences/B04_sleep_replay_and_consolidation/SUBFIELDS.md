@@ -28,8 +28,8 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Relevance-based fate of memories | [`subfields/03_relevance_based_fate_of_memories/DEEP.md`](subfields/03_relevance_based_fate_of_memories/DEEP.md) | done, batch 7 (2026-11-01) |
 | Targeted memory reactivation | [`subfields/04_targeted_memory_reactivation/DEEP.md`](subfields/04_targeted_memory_reactivation/DEEP.md) | done, batch 10 (2026-11-17) |
 | Slow-wave and REM roles | [`subfields/05_slow_wave_and_rem_roles/DEEP.md`](subfields/05_slow_wave_and_rem_roles/DEEP.md) | done, batch 11a (2026-11-25) |
-| Sleep and insight | | not started |
-| Neurochemistry of sleep and memory | | not started |
+| Sleep and insight | [`subfields/06_sleep_and_insight/DEEP.md`](subfields/06_sleep_and_insight/DEEP.md) | done, batch 11b (2026-12-07) |
+| Neurochemistry of sleep and memory | [`subfields/07_neurochemistry_of_sleep_and_memory/DEEP.md`](subfields/07_neurochemistry_of_sleep_and_memory/DEEP.md) | done, batch 11b (2026-12-07) |
 | Complementary learning systems | [`subfields/08_complementary_learning_systems/DEEP.md`](subfields/08_complementary_learning_systems/DEEP.md) | done, batch 7 (2026-11-01) |
 | Gist extraction by overlapping replay | [`subfields/09_gist_extraction_by_overlapping_replay/DEEP.md`](subfields/09_gist_extraction_by_overlapping_replay/DEEP.md) | done, batch 5 (2026-10-27) |
 | Replay and wake-sleep learning in AI | [`subfields/10_replay_and_wake_sleep_learning_in_ai/DEEP.md`](subfields/10_replay_and_wake_sleep_learning_in_ai/DEEP.md) | done, batch 7 (2026-11-01) |

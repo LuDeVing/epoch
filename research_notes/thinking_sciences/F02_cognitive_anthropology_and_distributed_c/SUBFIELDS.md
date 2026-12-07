@@ -31,10 +31,10 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Cognitive artefacts and cockpit studies | [`subfields/05_cognitive_artefacts_and_cockpit_studies/DEEP.md`](subfields/05_cognitive_artefacts_and_cockpit_studies/DEEP.md) | done, batch 7 (2026-11-01) |
 | External representations | [`subfields/06_external_representations/DEEP.md`](subfields/06_external_representations/DEEP.md) | done, batch 7 (2026-11-01) |
 | Epistemic (complementary) actions | [`subfields/07_epistemic_actions/DEEP.md`](subfields/07_epistemic_actions/DEEP.md) | done, batch 7 (2026-11-01) |
-| Five domains of study | | not started |
-| Extended cognition | | not started |
-| Activity theory and situated action | | not started |
-| Transactive memory | | not started |
+| Five domains of study | [`subfields/08_five_domains_of_study/DEEP.md`](subfields/08_five_domains_of_study/DEEP.md) | done, batch 11b (2026-12-07) |
+| Extended cognition | [`subfields/09_extended_cognition/DEEP.md`](subfields/09_extended_cognition/DEEP.md) | done, batch 11b (2026-12-07) |
+| Activity theory and situated action | [`subfields/10_activity_theory_and_situated_action/DEEP.md`](subfields/10_activity_theory_and_situated_action/DEEP.md) | done, batch 11b (2026-12-07) |
+| Transactive memory | [`subfields/11_transactive_memory/DEEP.md`](subfields/11_transactive_memory/DEEP.md) | done, batch 11b (2026-12-07) |
 
 ## Dig into next
 

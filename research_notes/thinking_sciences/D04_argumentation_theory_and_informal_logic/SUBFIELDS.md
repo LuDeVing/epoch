@@ -29,8 +29,8 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Argument evaluation criteria | [`subfields/05_argument_evaluation_criteria/DEEP.md`](subfields/05_argument_evaluation_criteria/DEEP.md) | done, batch 9 (2026-11-09) |
 | Formal argumentation frameworks (AI) | [`subfields/06_formal_argumentation_frameworks/DEEP.md`](subfields/06_formal_argumentation_frameworks/DEEP.md) | done, batch 9 (2026-11-09) |
 | Informal logic of natural-language deduction | [`subfields/07_informal_logic_of_natural_language_deduction/DEEP.md`](subfields/07_informal_logic_of_natural_language_deduction/DEEP.md) | done, batch 11a (2026-11-25) |
-| Rhetoric and multimodal argument | | not started |
-| Dialogue types | | not started |
+| Rhetoric and multimodal argument | [`subfields/08_rhetoric_and_multimodal_argument/DEEP.md`](subfields/08_rhetoric_and_multimodal_argument/DEEP.md) | done, batch 11b (2026-12-07) |
+| Dialogue types | [`subfields/09_dialogue_types/DEEP.md`](subfields/09_dialogue_types/DEEP.md) | done, batch 11b (2026-12-07) |
 
 ## Dig into next
 

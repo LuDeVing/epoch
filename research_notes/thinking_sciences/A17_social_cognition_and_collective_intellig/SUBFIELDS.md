@@ -40,7 +40,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Group ability and task type | [`subfields/09_group_ability_and_task_type/DEEP.md`](subfields/09_group_ability_and_task_type/DEEP.md) | done, batch 11a (2026-11-25) |
 | Transactive memory and reasoning | [`subfields/10_transactive_memory_and_reasoning/DEEP.md`](subfields/10_transactive_memory_and_reasoning/DEEP.md) | done, batch 9 (2026-11-09) |
 | Mass collaboration, deliberation | [`subfields/11_mass_collaboration_deliberation/DEEP.md`](subfields/11_mass_collaboration_deliberation/DEEP.md) | done, batch 11a (2026-11-25) |
-| Theory of mind | | not started |
+| Theory of mind | [`subfields/12_theory_of_mind/DEEP.md`](subfields/12_theory_of_mind/DEEP.md) | done, batch 11b (2026-12-07) |
 
 ## Dig into next
 

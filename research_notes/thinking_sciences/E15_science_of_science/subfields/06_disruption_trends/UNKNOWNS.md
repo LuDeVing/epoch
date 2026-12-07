@@ -1,0 +1,36 @@
+# Disruption trends: what we don't know and should test
+
+*Candidates for the schema that are not established. Nothing here goes into SCHEMA.md until its test passes. Source: DEEP.md, claims.jsonl, critique.md in this folder.*
+
+## Test before adding
+
+| ID | What we don't know | If it works, we add | Schema part | Evidence so far | Test (arms at equal tokens; items; metric) | Add if | Priority |
+|---|---|---|---|---|---|---|---|
+| E15.06-U1 | Does a code-computed retrieval distance (isolation) pick better novel outputs than the model rating its own outputs? | Retrieval-isolation selector for open mode | S7 (open), S3 | K20, K17; c19, c20, c21; single-source, economics papers and DBLP, not agent output | 100 NoveltyBench prompts; A: self-rating selects; B: nearest-neighbour distance to a prior-answer set selects; same tokens; metric: human or execution-checked novelty of selected output | B beats A by at least 0.10 Spearman with human rating, or +5 points in human top-half rate | High |
+| E15.06-U2 | Does a length-residualised novelty score still agree with humans? | Length normalisation as default on any model-judged novelty score | G5 | K06, K27; a07, d16; AI ideas 32 percent longer, no length regression in source; human-only for reference length | Same 100 items; A: raw LLM rating; B: rating residualised on token length; metric: agreement with human ranking and correlation of pick with length | B loses under 0.05 agreement and cuts length correlation below 0.1 | High |
+| E15.06-U3 | Does high perplexity of a draft under a reference model flag items that need an extra test? | Perplexity flag as an S4 or S6 trigger | S4, S6, G1 | K18; b19; single-source, human papers, peer review outcomes, not agent drafts | Checked-mode items with known answers; A: current S4; B: top 10 percent perplexity attempts get an extra test; metric: pass rate at equal tokens | B at least +2 points pass rate with no loss on other items | Med |
+| E15.06-U4 | Does the share of assumptions repeating the first method predict a stuck run early? | Belief-adoption signal as an impasse trigger | S6 | K19, K32; c24, d09; two shifts, both CS, selected after the fact, older models (gpt-4o-mini) | ARC and BRAINTEASER impasse-prone items; A: current impasse rules; B: also fire when repeat share stays above threshold for 2 rounds; metric: pass rate and rounds to success | B fires at least one round earlier on 60 percent of eventual failures with under 20 percent false fires, and pass rate does not drop | Med |
+| E15.06-U5 | Is per-item embedding novelty stable enough to rank agent outputs? | Embedding novelty as a group-level check only (or reject) | O evaluation | K28; d07; cross-seed rho 0.55, cross-pipeline -0.145, ICLR only | 50 items, 5 seeds, 2 embedding models; metric: Spearman across seeds | Add per-item use only if rho is at least 0.8 across seeds and models; otherwise group-level only | Med |
+| E15.06-U6 | Does an execution or test step before crediting novelty remove the ideation-execution gap for scaffold ideas? | Run-before-credit rule for open-mode picks | S4, S8, G8 | K27; d17; human executors, N=43, NLP only, authors lacked power | 30 scaffold ideas vs 30 plain ideas; pre-run rating vs post-run result; metric: mean score drop | Scaffold drop is at least 0.5 points smaller than plain drop, else keep rule as logging only | Med |
+| E15.06-U7 | Does an n/a flag for empty evidence lower false novelty picks? | n/a rule for empty retrieval or reference sets | Logging, G5 | K03; d01; both sides of the disruption debate agree empty records need handling; our bench untested | Items where retrieval returns nothing; A: default score; B: n/a and excluded from selection; metric: false novelty picks | B lowers false picks by at least 20 percent relative; costs no tokens | High |
+| E15.06-U8 | Does a knowledge-independence check on cited sources detect single-lineage arguments? | Independence check on sources in an answer | S8, memory | K25; d03; one paper, human OpenAlex data | Items needing cited support; A: no check; B: code checks whether cited sources cite each other; metric: accuracy of claims in single-lineage vs independent cases | B predicts wrong answers at AUC 0.60 or higher | Low |
+| E15.06-U9 | Is reporting several score variants worth the extra cost? | Standing rule: report 2-3 variants per score | Bench reporting, G7 | K09, K29; b09, d13, d14; human literature | Re-score existing results with 3 variants (window or denominator) of one metric; metric: count of arm comparisons whose sign flips | Add if more than 10 percent of comparisons flip sign | Med |
+| E15.06-U10 | Does the LLM rater's below-chance AUC come from prompt or construct? | A tested way to rate novelty with an LLM, or a ban | O evaluation, G8 | K16; c14, d06; one model, one corpus, no prompt ablation | 5 prompts x 3 models on 500 ICLR-like items; metric: AUC against citations and against expert labels | Add the rater only if some prompt reaches AUC 0.65 on both labels at all 3 models; otherwise keep ban | Low |
+| E15.06-U11 | Does popularity-weighted retrieval concentrate an agent on well-known sources like citations do in large fields? | Rank-flattening in retrieval (sample from tail) | S3 open mode, memory | K23; d18; human citations only; no agent measurement | Open items; A: top-k by popularity; B: sample across popularity bands; metric: distinct directions per item and human novelty | B gives at least 15 percent more distinct directions with no loss in checked quality | Med |
+| E15.06-U12 | Do conceptual vs empirical item types need different modes (conceptual items scoring higher novelty but fewer)? | Item-type tag in S0 gate | S0 | K21; a19; marketing papers only; GPT-4o mini labeller 89-97 percent | Bench items tagged by the LLM labeller; metric: mode choice vs pass rate | Add if tag improves mode choice accuracy by at least 5 points | Low |
+
+## Open questions we cannot test on our bench yet
+
+- Whether any disruption or novelty measure is immune to both zero-reference and reference-length artefacts: needs a shared dataset where both methods run on the same papers (OpenAlex plus MAG). We have no citation corpus.
+- Whether belief signals lead disruption outside computer science: needs labelled paradigm shifts in biology or economics with dated abstracts.
+- Whether LLM use causally changes breadth of sources: needs an experiment with randomised LLM access; our bench could do this for agents but not for human authors.
+- Which disruption variant matches expert judgement across fields: needs expert labels beyond award sets and biomedicine.
+- Team-size sign: needs both handling methods on one dataset. Not relevant to our agent unless ensemble size is proposed on that basis.
+- Original Funk and Owen-Smith 2017, Bornmann 2020 and Leydesdorff 2021 exact claims: need the papers opened.
+- Tang 2024 (646,100 AI papers): not located.
+
+## Order to run
+
+1. U7 (n/a flag for empty evidence): nearly free, high chance it matters on retrieval-grounded items.
+2. U2 (length-residualised novelty): cheap, directly protects G5 and G8 from the length confound seen in the idea studies.
+3. U1 (retrieval isolation vs self-rating): the biggest expected gain for open mode; reuses the NoveltyBench set.

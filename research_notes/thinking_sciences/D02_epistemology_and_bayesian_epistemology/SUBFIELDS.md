@@ -29,7 +29,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Imprecise credences | [`subfields/05_imprecise_credences/DEEP.md`](subfields/05_imprecise_credences/DEEP.md) | done, batch 10 (2026-11-17) |
 | Belief revision (AGM) | [`subfields/06_belief_revision_agm/DEEP.md`](subfields/06_belief_revision_agm/DEEP.md) | done, batch 5 (2026-10-27) |
 | Formal learning theory | [`subfields/07_formal_learning_theory/DEEP.md`](subfields/07_formal_learning_theory/DEEP.md) | done, batch 11a (2026-11-25) |
-| Justification theories | | not started |
+| Justification theories | [`subfields/08_justification_theories/DEEP.md`](subfields/08_justification_theories/DEEP.md) | done, batch 11b (2026-12-07) |
 | Social epistemology | [`subfields/09_social_epistemology/DEEP.md`](subfields/09_social_epistemology/DEEP.md) | done, batch 9 (2026-11-09) |
 
 ## Dig into next

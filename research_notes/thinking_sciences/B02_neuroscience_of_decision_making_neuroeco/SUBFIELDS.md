@@ -34,7 +34,7 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Foraging and patch leaving | [`subfields/08_foraging_and_patch_leaving/DEEP.md`](subfields/08_foraging_and_patch_leaving/DEEP.md) | done, batch 7 (2026-11-01) |
 | Pruning of decision trees | [`subfields/09_pruning_of_decision_trees/DEEP.md`](subfields/09_pruning_of_decision_trees/DEEP.md) | done, batch 8 (2026-11-01) |
 | Confidence and metacognition | [`subfields/10_confidence_and_metacognition/DEEP.md`](subfields/10_confidence_and_metacognition/DEEP.md) | done, batch 8 (2026-11-01) |
-| Risk, loss and social choice | | not started |
+| Risk, loss and social choice | [`subfields/11_risk_loss_and_social_choice/DEEP.md`](subfields/11_risk_loss_and_social_choice/DEEP.md) | done, batch 11b (2026-12-07) |
 
 ## Dig into next
 

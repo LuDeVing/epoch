@@ -1,0 +1,31 @@
+# Transactive memory: what we don't know and should test
+*Candidates for the schema that are not established. Nothing here goes into SCHEMA.md until its test passes. Source: DEEP.md, claims.jsonl, critique.md in this folder.*
+
+## Test before adding
+| ID | What we don't know | If it works, we add | Schema part | Evidence so far | Test (arms at equal tokens; items; metric) | Add if | Priority |
+|---|---|---|---|---|---|---|---|
+| F02.11-U1 | Does exchange-then-decide beat plain discussion and a vote when isolated contexts hold different facts? | Operator "disclose then decide" for multi-view subtasks | O (new), S3 | b26, d09, d13, K12; single-source, two labs on related protocols, token cost vs debate unreported | Arms: plain discussion; exchange-then-decide; vote of subset-holding attempts; one call with all facts (ceiling). 40-60 HiddenBench-style items. Metric: accuracy and share of required facts disclosed | Beats vote and plain discussion by 10+ points at equal tokens, on 2+ item families | High |
+| F02.11-U2 | Does a disclosed who-holds-what map (label plus location) beat no map and a prose description for routing to sub-agents? | Capability/holder directory in memory, with date | memory, S | d01-d03, d11, d12, K21, K22; single-source; map arm never tested by authors | Incognita-style: 6 role-isolated holders, 18+ tasks x 3 repeats. Arms: no map; map; prose. Metric: success, wrong-holder questions, tokens | Map raises success 0.10+ over none and beats prose, or cuts wrong-holder questions 40%+ | High |
+| F02.11-U3 | Does a code-kept "facts still missing" list help when information is split? | Missing-facts tracker in S1/S3 for multi-source tasks | S | b28, K14; single-source, authors' benchmark, no variance | iAgents-style schedule and reasoning items. Arms: with vs without list. Metric: accuracy | +5 points or more on 2 task families | High |
+| F02.11-U4 | Does a track-record reliability profile of sources beat majority vote when sources are not adversarial? | Source weighting from history | O | c01-c05, c26, d04, K16; single-source; natural gains small; token parity unreported | 90+ questions, 3-4 simulated peers with domain-uneven accuracy. Arms: majority; best fixed peer; profile-weighted vote. Metric: accuracy, tokens | +1.5 points over majority at equal tokens, no loss when peers are equal | Med |
+| F02.11-U5 | Does lineage tagging of stored claims lower false admission on real (not synthetic) multi-context stores? | Lineage field and independent-source counting in memory writes | G4 extension, memory | c06-c08, d06, d07, K17; single-source; synthetic pools | Store with true evidence, reworded copies of one false claim, one independent true claim. Arms: plain; dedupe; lineage count. Metric: false adoption, true adoption | False adoption down 30% or more with true adoption within 5 points | Med |
+| F02.11-U6 | Does a monitor/dedupe pass before pooling recall remove the group recall loss in LLM groups? | Monitor step before merging contexts | O verify | b06, K07; human only, k=12 dissertations | Recall tasks, groups of 3. Arms: joint discussion; pooled union of solos; joint plus monitor. Metric: recall vs pooled solo | Joint-plus-monitor within 3 points of pooled union and above plain joint | Med |
+| F02.11-U7 | Does LLM group recall fall below pooled solo recall (collaborative inhibition), and does shared history remove it? | If yes: pool by union in code, not by discussion | G5 note | b01-b07, K05, K06; human only | Same items; arms: joint, pooled union, joint with shared-history context. Metric: recall | Joint below union by 5+ points, so rule "pool in code" is justified | Med |
+| F02.11-U8 | Do attribution tags in aggregation prompts bias the decider? | Strip authorship from aggregated inputs everywhere | G5 extension | d14, K24; single-source, small open models, abstract only | Same aggregation items. Arms: tags kept, removed, shuffled. Metric: accuracy | Removal or shuffle +5 points on our backbone | Med |
+| F02.11-U9 | Is forced dissent safe on our backbone, and can a cheap probe predict the sign? | Per-backbone switch for any devil's advocate step | G | b24, d11, K13; single-source; sign differs by model | Four-agent hidden-profile items, 0/25/50% adversarial. Metric: accuracy by fraction; check probe fingerprint predicts sign | Probe predicts sign on 4 of 5 backbones | Low |
+| F02.11-U10 | Does imposed role assignment hurt versus self-chosen split for agent copies? | Let sub-agents choose their split, or do not split | S/O role | a08, K01, K04; single study, one-tailed, no replication | QA corpus split over 2 copies. Arms: assigned; self-chosen; both read all. Metric: joint recall | Self-chosen beats assigned by 5+ points | Low |
+| F02.11-U11 | Does a facilitator that summarises and nudges quiet contexts help agent teams as in the human trial? | Facilitator role in multi-context runs | O | d13, K23; humans only, three interventions bundled | Hidden-profile items. Arms: no facilitator; summary only; summary plus ask-quiet-agent. Metric: accuracy | Facilitator beats exchange-then-decide or adds to it by 5+ points | Low |
+| F02.11-U12 | Does a shared store of past solved trajectories help at equal tokens on our tasks? | Cross-run trajectory retrieval in memory | memory | a25, a26, K15; single-source; no equal-token control | Retrieval of same-type trajectories vs none vs random. Metric: success, tokens per solved item | +5 points at equal tokens | Low |
+
+## Open questions we cannot test on our bench yet
+- Wegner 1991 replication with real couples: needs human participants.
+- Sparrow Studies 2-4 numbers: need the paywalled Science paper or a replication.
+- Bachrach 2019 effect sizes: closed access; would give priors for team design.
+- FANToM on current models: needs the benchmark run on our backbone.
+- Real multi-agent write histories for lineage tests: need logs from our own multi-context runs.
+- Token cost of exchange-then-decide vs debate in published work: not reported anywhere found.
+
+## Order to run
+1. F02.11-U1: biggest published effect (0.04 to 0.80), cheap, and decides whether any multi-context step belongs in the schema.
+2. F02.11-U2: the central transactive-memory claim (directory beats flat) has no direct test anywhere.
+3. F02.11-U3: cheapest ablation, large published drop, reuses the U1 items.

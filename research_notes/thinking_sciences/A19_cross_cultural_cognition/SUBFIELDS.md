@@ -33,12 +33,12 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Causal attribution | [`subfields/03_causal_attribution/DEEP.md`](subfields/03_causal_attribution/DEEP.md) | done, batch 10 (2026-11-17) |
 | Categorisation and attention | [`subfields/04_categorisation_and_attention/DEEP.md`](subfields/04_categorisation_and_attention/DEEP.md) | done, batch 10 (2026-11-17) |
 | Origins: social orientation hypothesis | [`subfields/05_origins_social_orientation_hypothesis/DEEP.md`](subfields/05_origins_social_orientation_hypothesis/DEEP.md) | done, batch 11a (2026-11-25) |
-| Within-culture comparisons | | not started |
+| Within-culture comparisons | [`subfields/06_within_culture_comparisons/DEEP.md`](subfields/06_within_culture_comparisons/DEEP.md) | done, batch 11b (2026-12-07) |
 | Priming of orientation | [`subfields/07_priming_of_orientation/DEEP.md`](subfields/07_priming_of_orientation/DEEP.md) | done, batch 9 (2026-11-09) |
 | Individual-level links | [`subfields/08_individual_level_links/DEEP.md`](subfields/08_individual_level_links/DEEP.md) | done, batch 9 (2026-11-09) |
 | Critiques and universals | [`subfields/09_critiques_and_universals/DEEP.md`](subfields/09_critiques_and_universals/DEEP.md) | done, batch 9 (2026-11-09) |
-| WEIRD samples | | not started |
-| Number, space, colour across cultures | | not started |
+| WEIRD samples | [`subfields/10_weird_samples/DEEP.md`](subfields/10_weird_samples/DEEP.md) | done, batch 11b (2026-12-07) |
+| Number, space, colour across cultures | [`subfields/11_number_space_colour_across_cultures/DEEP.md`](subfields/11_number_space_colour_across_cultures/DEEP.md) | done, batch 11b (2026-12-07) |
 
 ## Dig into next
 

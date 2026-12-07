@@ -39,6 +39,7 @@ Subfields are researched in batches. Each gets a folder `<field>/subfields/NN_sl
 | 9 | 2026-11-10 | Productive failure plus 99 Med subfields over 50 fields (450 total) | each field's `SUBFIELDS.md`, section "Deep research" |
 | 10 | 2026-11-20 | Last 25 Med plus first 75 Low subfields (550 total) | each field's `SUBFIELDS.md`, section "Deep research" |
 | 11a | 2026-12-07 | 44 Low subfields over 39 fields (594 total). Source audit: 244 of 374 established claims confirmed, 107 reworded, 23 downgraded | each field's `SUBFIELDS.md`, section "Deep research" |
+| 11b | 2026-12-07 | Last 43 Low subfields over 23 fields: all 637 subfields now researched (624 folders; 13 rows covered inside another folder). Source audit: 192 of 327 established claims confirmed, 103 reworded, 32 downgraded | each field's `SUBFIELDS.md`, section "Deep research" |
 
 ---
 

@@ -33,11 +33,11 @@ One folder per subfield in `subfields/`. Read `DEEP.md` first; section 7 is what
 | Division of cognitive labour | [`subfields/05_division_of_cognitive_labour/DEEP.md`](subfields/05_division_of_cognitive_labour/DEEP.md) | done, batch 7 (2026-11-01) |
 | Epistemic diversity | [`subfields/06_epistemic_diversity/DEEP.md`](subfields/06_epistemic_diversity/DEEP.md) | done, batch 9 (2026-11-09) |
 | Judgment and credence aggregation | [`subfields/07_judgment_and_credence_aggregation/DEEP.md`](subfields/07_judgment_and_credence_aggregation/DEEP.md) | done, batch 7 (2026-11-01) |
-| Testimony, trust and peer disagreement | | not started |
+| Testimony, trust and peer disagreement | [`subfields/08_testimony_trust_and_peer_disagreement/DEEP.md`](subfields/08_testimony_trust_and_peer_disagreement/DEEP.md) | done, batch 11b (2026-12-07) |
 | Peer review and replication | [`subfields/09_peer_review_and_replication/DEEP.md`](subfields/09_peer_review_and_replication/DEEP.md) | done, batch 9 (2026-11-09) |
 | Values and inductive risk | [`subfields/10_values_and_inductive_risk/DEEP.md`](subfields/10_values_and_inductive_risk/DEEP.md) | done, batch 10 (2026-11-17) |
-| Group belief and justification | | not started |
-| Epistemic injustice and misinformation | | not started |
+| Group belief and justification | [`subfields/11_group_belief_and_justification/DEEP.md`](subfields/11_group_belief_and_justification/DEEP.md) | done, batch 11b (2026-12-07) |
+| Epistemic injustice and misinformation | [`subfields/12_epistemic_injustice_and_misinformation/DEEP.md`](subfields/12_epistemic_injustice_and_misinformation/DEEP.md) | done, batch 11b (2026-12-07) |
 | Kuhn and paradigm crisis | [`subfields/13_kuhn_and_paradigm_crisis/DEEP.md`](subfields/13_kuhn_and_paradigm_crisis/DEEP.md) | done, batch 10 (2026-11-17) |
 
 ## Dig into next

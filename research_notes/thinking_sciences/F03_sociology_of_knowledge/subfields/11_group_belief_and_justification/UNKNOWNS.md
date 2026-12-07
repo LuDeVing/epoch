@@ -1,0 +1,32 @@
+# Group belief and justification: what we don't know and should test
+*Candidates for the schema that are not established. Nothing here goes into SCHEMA.md until its test passes. Source: DEEP.md, claims.jsonl, critique.md in this folder.*
+
+## Test before adding
+| ID | What we don't know | If it works, we add | Schema part | Evidence so far | Test (arms at equal tokens; items; metric) | Add if | Priority |
+|---|---|---|---|---|---|---|---|
+| F03.11-U1 | Does listing facts first, merging in code, then deciding fix failures when evidence is split across sources? | Split-then-merge step for multi-source items | S2 / S3 | K10; d06 (0.037 to 0.800 on 18 tasks), d07; single-source, synthetic tasks; humans agree (Lu 2012) | Arms: (a) all evidence in one prompt, (b) fragments then free pooling, (c) fragments listed, code-merged, then decide. 100 multi-document items, 3 seeds. Accuracy | (c) within 2 pp of (a) and beats (b) by >= 10 pp on real (not synthetic) items | High |
+| F03.11-U2 | Does a forced counterexample attempt raise accuracy, or only lower conformity? | One refutation attempt against the code-chosen leader, then code re-vote | S7 / S8 | K13; c07, d05, d06; contested (model-specific, sometimes harmful) | Vote of N vs vote of N-1 plus 1 counterexample attempt. 150 closed-answer items. Accuracy; correct leaders wrongly overturned | Net accuracy >= +2 pp and wrongly overturned correct leaders < 3% | Med |
+| F03.11-U3 | Does a second model family in the vote cut shared errors and lift accuracy? | Cross-family vote (if a second model is available) | G4 / S3 | K03; a03, d09, d10, d13; contested, small models only | N same-model attempts vs N/2 + N/2 two families, code vote. 150 reasoning items. Accuracy; agreement-when-wrong | >= +2 pp with CI above 0 and agreement-when-wrong falls | Med |
+| F03.11-U4 | Does premise-based aggregation beat conclusion-based on linked questions (discursive dilemma)? | Premise vote then code-derived conclusion for multi-step items | S7 | K15; a14, a24; no LLM study; single-source theory | Proposition-wise vote vs premise-based vote plus code derivation vs conclusion-only vote. 100 linked items with known premises. Accuracy; share of inconsistent final answers | Premise-based >= +2 pp, or inconsistency halved with no accuracy loss | Med |
+| F03.11-U5 | Does a tuned debate (more agents, not rounds) beat a code vote at equal FLOP on our model? | Optional debate step for hard items only | G9 (would soften) | K02 contested; d04 (+1.3 pp debate, +2.7 pp MoA over self-consistency); d11, d13 find ties or losses | Vote vs 1-round 3-agent debate vs 1-layer MoA; equal tokens; 150 hard items. Accuracy by difficulty | Debate beats vote by >= 3 pp with CI above 0 on hard items, 2 seeds. Otherwise G9 stays | Low |
+| F03.11-U6 | Is sequential revision better than simultaneous when several sub-agents edit one plan? | Sequential-edit rule for multi-part plans | S5 | d14 abstract only; resource-allocation tasks | Simultaneous vs sequential plan revision, equal tokens, 60 multi-part planning items. Goal attainment | Sequential >= +10 pp | Low |
+| F03.11-U7 | Does stripping attribution tags and counts from carried-over memory raise accuracy? | Attribution-free memory format | memory / G5 | d07 (+13 to +24 on small models, synthetic); c13 (-33.3% conformity) | Memory with attempt labels and counts vs stripped, equal tokens. 100 loop items. Accuracy; flip rate | Stripped >= +2 pp, or flips down >= 20% relative | High |
+| F03.11-U8 | Does down-weighting entangled attempts improve the vote? | Error-correlation weight in code vote | G5 | K08; b20, d10; single-source for the weighting idea | Plain vote vs vote weighted by measured pairwise disagreement history. 200 items. Accuracy | >= +1.5 pp and no loss on easy items | Low |
+| F03.11-U9 | How large is the wrong-hint flip rate for our frontier model, and does it grow with number of peers? | Numeric alarm threshold for G4 (the ban stays) | G4 | K04, K20; d01, d03; small open models only | No hint vs wrong hint x1, x3, x6 vs right hint x3. 100 items. Correct-to-wrong rate | If flip rate is > 10 pp above baseline, keep the ban with the measured figure cited; if < 2 pp, mark G4 evidence as small-model only. No behaviour change either way | High |
+| F03.11-U10 | Does asking for the original answer recover private belief after pressure (silent dissent)? | A "restate your first answer" probe at impasse | S6 / G1 | K19; d02 single-source, open models, steering worked in 2 of 4 | Answer after seeing wrong peers vs answer to a "first independent answer" probe. 100 items. Accuracy | Probe recovers >= 50% of flipped items | Low |
+| F03.11-U11 | Do code-located failing outputs beat "rethink" and peer comment for revision on our tasks? | Nothing new (confirms G2) | G2 / S5 | K07; a20, b24; single-source numbers | Revise from located failure vs from peer comment vs "rethink". 100 items. Fix rate and break rate | Located-failure fix rate beats peer comment by >= 15 pp; if not, downgrade the G2 evidence mark | Med |
+
+## Open questions we cannot test on our bench yet
+- Debate or group protocols on a frontier reasoning model at truly equal tokens: needs many runs of a frontier model per item; affordable only on a small item set.
+- Primary-text claims of Gilbert, Lackey and Goldman: needs the books or papers read; the useful candidate (Lackey's disclosure-and-deliberation criterion) is covered by U1.
+- Gilbert's joint commitment: no operational test exists; skip.
+- Human-LLM mixed groups (human median shown to models, Schoenegger): needs human forecasts and resolved real-world questions.
+- Hidden-profile repair on real documents (not synthetic): needs a labelled multi-source item set.
+- Whether abstract-only 2026 results (d14, d15, d16) hold: full texts must be read.
+- Lu 2012 and Becker 2017 full-text effect sizes: paywalled or unread.
+- Why Du 2023 saw gains that later studies did not reproduce: needs the original prompts and a rerun with matched samples.
+
+## Order to run
+1. **F03.11-U9 (wrong-hint flip rate):** cheapest, one prompt template, and it tells us how much G4's ban matters for our own model rather than for small open models.
+2. **F03.11-U1 (split-then-merge):** the largest reported effect (up to +0.76) and a pure code change, but so far only on synthetic tasks, so verify on real items first.
+3. **F03.11-U7 (attribution-free memory):** nearly free, large reported gain (+13 to +24), and it hardens G5.
